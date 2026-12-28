@@ -1,0 +1,114 @@
+section,deck,pack,level,keywords,terms,kind,main_card_id
+Know the Test,The Four Skills,What is IELTS Academic?,1,Academic test|Who takes it|Four skills,IELTS,teach,2
+Know the Test,The Four Skills,How long does each part take?,1,Listening 30 minutes|Reading 60 minutes|Writing 60 minutes|Speaking 11-14 minutes,,teach,10
+Know the Test,The Four Skills,How is the test taken?,1,Computer test|Writing on Paper option|Check your centre,Writing on Paper,teach,20
+Know the Test,The Four Skills,What order do the papers follow?,1,Listening Reading Writing|No breaks|Speaking timing|Computer test,,teach,888
+Know the Test,Band Scores,What is a band score?,1,Scale 1 to 9|Half bands|Overall average,Band score,teach,28
+Know the Test,Band Scores,How are Listening and Reading marked?,1,40 questions|One mark each|No penalty for guessing,Raw score,teach,36
+Know the Test,Band Scores,How are Writing and Speaking marked?,1,Four criteria|Equal weight|Public descriptors,Band descriptors,teach,44
+Know the Test,Band Scores,How do averages round and convert?,2,.25 rounds up|.75 rounds up|30 of 40 Band 7|23 of 40 Band 6,,teach,894
+Know the Test,Band Scores,Review: the test,1,Four skills|Band score|Raw score|Writing on Paper option,,review,52
+Words and Grammar,Paraphrasing,What is a paraphrase?,1,"Same meaning, new words|Spot it in questions",Paraphrase,teach,57
+Words and Grammar,Paraphrasing,How do synonyms help?,1,Swap a word|Check the fit,Synonym,teach,65
+Words and Grammar,Paraphrasing,How does word form change?,2,Noun from verb|Change the sentence shape,Nominalisation|Word family,teach,73
+Words and Grammar,Academic Words,Words for research,2,analyse|evidence|data|findings,Academic vocabulary,teach,81
+Words and Grammar,Academic Words,Words for cause and effect,2,factor|impact|lead to|result from,,teach,91
+Words and Grammar,Academic Words,Words for change,2,increase|decline|significant|gradual,,teach,101
+Words and Grammar,Academic Words,What is a collocation?,2,make progress|conduct research|play a role,Collocation,teach,111
+Words and Grammar,Topic Words,Education words,2,tuition fees|curriculum|literacy,,teach,119
+Words and Grammar,Topic Words,Environment words,2,emissions|biodiversity|renewable energy,,teach,127
+Words and Grammar,Topic Words,Technology words,2,automation|artificial intelligence|privacy,,teach,135
+Words and Grammar,Topic Words,Health words,2,obesity|sedentary|public health,,teach,143
+Words and Grammar,Topic Words,City and society words,2,urbanisation|infrastructure|ageing population,,teach,151
+Words and Grammar,Topic Words,Review: words,2,Paraphrase|Collocation|emissions|curriculum|urbanisation,,review,159
+Words and Grammar,Sentence Building,What is a complex sentence?,2,Main clause|Subordinate clause,Complex sentence|Subordinate clause|Main clause,teach,167
+Words and Grammar,Sentence Building,What do relative clauses do?,2,"who, which, that|Add detail",Relative clause,teach,175
+Words and Grammar,Sentence Building,How do conditionals work?,2,Real condition|Unreal condition,Conditional sentence,teach,183
+Words and Grammar,Sentence Building,When is the passive useful?,2,Action over actor|be plus past participle,Passive voice|Past participle,teach,191
+Words and Grammar,Common Errors,Which article do you need?,2,a or an|the|no article,Article,teach,199
+Words and Grammar,Common Errors,What is subject-verb agreement?,2,Singular verb|Plural verb,Subject-verb agreement,teach,207
+Words and Grammar,Common Errors,Which nouns have no plural?,2,information|research|advice,Uncountable noun,teach,215
+Words and Grammar,Common Errors,How do commas go wrong?,3,Comma splice|Full stop or connector,Comma splice,teach,223
+Words and Grammar,Common Errors,Review: grammar,3,Relative clause|Passive voice|Uncountable noun|Comma splice,,review,231
+Listening,Listening Basics,What happens in the four parts?,1,Everyday conversation|Everyday talk|Study discussion|Lecture,,teach,237
+Listening,Listening Basics,How often do you hear it?,1,Played once|Read questions first|Answers in order,,teach,247
+Listening,Listening Basics,What is a word limit?,1,No more than two words|Hyphenated words|Over the limit loses,Word limit,teach,255
+Listening,Listening Basics,How does Listening transfer time work?,1,Transfer time|2 min check|10 min paper|AND/OR A NUMBER|Choose TWO,Transfer time,teach,900
+Listening,Listening Question Types,How do completion tasks work?,2,Form|Note|Table|Sentence completion,Completion task,teach,263
+Listening,Listening Question Types,How do choice and matching work?,2,Multiple choice|Matching list,,teach,273
+Listening,Listening Question Types,How do you label a map?,2,Direction words|Start point,Map labelling,teach,281
+Listening,Listening Question Types,What are flow-charts and short answers?,2,Flow-chart completion|Short-answer question|Diagram labelling|ALL CAPS,,teach,906
+Listening,Listening Traps,What is a distractor?,3,Speaker corrects themselves|Wait for the final answer,Distractor,teach,289
+Listening,Listening Traps,What is a signpost phrase?,3,Moving on|In contrast|To sum up,Signposting,teach,297
+Listening,Listening Traps,How do you avoid spelling losses?,2,Dictated letters|Dates and numbers|Plural endings,,teach,305
+Listening,Listening Traps,Review: listening,3,Word limit|Distractor|Signposting|Map labelling,,review,314
+Reading,Reading Strategy,How do you split the hour?,1,About 20 minutes a section|Move on when stuck|No extra transfer time,,teach,320
+Reading,Reading Strategy,What is skimming?,1,Main idea fast|Titles and first sentences,Skimming,teach,328
+Reading,Reading Strategy,What is scanning?,1,Hunt one detail|Names and numbers,Scanning,teach,336
+Reading,Reading Strategy,What is a topic sentence?,2,Paragraph main point|Often first,Topic sentence,teach,344
+Reading,"True, False, Not Given","True, False or Not Given?",2,Agrees|Contradicts|No information,True/False/Not Given,teach,352
+Reading,"True, False, Not Given","Yes, No or Not Given?",3,Writer's views|Writer's claims,,teach,360
+Reading,"True, False, Not Given",Which words change the meaning?,3,all or some|always or often|must or may,Qualifier,teach,368
+Reading,"True, False, Not Given",How do T/F/NG and Y/N/NG differ?,2,True/False/Not Given|Yes/No/Not Given|Facts vs views,Yes/No/Not Given,teach,912
+Reading,Matching Tasks,How do you match headings?,3,Whole paragraph idea|Ignore single details,Matching headings,teach,377
+Reading,Matching Tasks,How do you find information?,3,Matching information|Any order,Matching information,teach,385
+Reading,Matching Tasks,How do features and endings match?,3,Matching features|Matching sentence endings|People and theories,Matching features|Matching sentence endings,teach,393
+Reading,Completion and Choice,How do summary tasks work?,2,Words from the text|Words from a list|Grammar must fit,Summary completion,teach,401
+Reading,Completion and Choice,How do short answers work?,2,Text words only|Figures or words|Diagram labels,,teach,409
+Reading,Completion and Choice,How do you choose one option?,3,Remove wrong options|Trap: true but irrelevant,,teach,417
+Reading,Completion and Choice,How do you guess an unknown word?,3,Context clues|Prefix and suffix,Context clue,teach,425
+Reading,Completion and Choice,Review: reading,3,Skimming|Scanning|True/False/Not Given|Matching headings|Summary completion,,review,434
+Writing Task 1,Task 1 Basics,What does Task 1 ask?,2,150 words|About 20 minutes|Report visuals only,,teach,440
+Writing Task 1,Task 1 Basics,What is an overview?,2,Main trends|No small figures|Band 6 and up,Overview,teach,448
+Writing Task 1,Task 1 Basics,Which features do you pick?,3,Highest and lowest|Group similar data,Key features,teach,456
+Writing Task 1,Task 1 Basics,How is Task 1 structured?,3,Introduction paraphrase|Overview|Two detail paragraphs,,teach,464
+Writing Task 1,Describing Trends,Which verbs show movement?,2,rise|fall|fluctuate|level off,Trend language,teach,472
+Writing Task 1,Describing Trends,How big is the change?,2,sharply|slightly|steadily|a sharp rise,,teach,482
+Writing Task 1,Describing Trends,"by, to or at?",3,rose by|rose to|stood at,,teach,492
+Writing Task 1,Describing Trends,Which tense fits the dates?,3,Past dates|Future projections,,teach,500
+Writing Task 1,Comparing Data,How do you compare two figures?,2,higher than|twice as many|whereas,,teach,508
+Writing Task 1,Comparing Data,How do you report shares?,3,a quarter|the majority|just under,Proportion,teach,516
+Writing Task 1,Comparing Data,number or amount?,3,Countable data|Uncountable data|percentage of,,teach,525
+Writing Task 1,Comparing Data,How do static charts and tables differ?,3,Static chart|Dynamic chart|Percentage point|Task achievement,Percentage point|Task achievement,teach,917
+Writing Task 1,Processes and Maps,How do you describe a process?,3,Sequence words|Passive for stages|Count the stages,Process diagram,teach,533
+Writing Task 1,Processes and Maps,How do you describe a map?,3,was replaced by|to the north|was extended,,teach,541
+Writing Task 1,Processes and Maps,Which tenses fit maps and natural cycles?,3,Past simple passive|Present perfect|Future passive|Natural cycle,,teach,923
+Writing Task 1,Processes and Maps,Review: Task 1,3,Overview|Key features|Trend language|Proportion|Process diagram,,review,549
+Writing Task 2,Task 2 Basics,What does Task 2 ask?,2,250 words|About 40 minutes|Double weight,,teach,554
+Writing Task 2,Task 2 Basics,What are the four criteria?,2,Task response|Coherence and cohesion|Lexical resource|Grammatical range and accuracy,Task response|Coherence and cohesion|Lexical resource|Grammatical range and accuracy,teach,562
+Writing Task 2,Task 2 Basics,What lowers a score fast?,2,Off topic|Memorised answers|Bullet points|Copied wording,,teach,572
+Writing Task 2,Question Types,What is an opinion essay?,2,To what extent|Agree or disagree,Opinion essay,teach,582
+Writing Task 2,Question Types,What is a discussion essay?,3,Both views|Your opinion,Discussion essay,teach,590
+Writing Task 2,Question Types,What are problem and two-part essays?,3,Causes and solutions|Two direct questions,,teach,598
+Writing Task 2,Question Types,What about advantages and disadvantages?,3,Outweigh question|Cover both sides,,teach,606
+Writing Task 2,Question Types,How do you classify real prompts?,3,Positive or negative|Balanced pros cons|Using I|No contractions,,teach,929
+Writing Task 2,Planning and Position,How do you plan an essay?,3,Underline parts|Two main ideas|Five minutes,,teach,614
+Writing Task 2,Planning and Position,What is a position?,3,Clear view|Same throughout,Position,teach,622
+Writing Task 2,Planning and Position,What goes in the introduction?,3,Paraphrase the prompt|Thesis statement,Thesis statement,teach,630
+Writing Task 2,Building Paragraphs,How does a body paragraph work?,3,Point|Explanation|Example,,teach,638
+Writing Task 2,Building Paragraphs,How do you avoid overgeneralising?,4,may|tend to|in many cases,Hedging,teach,646
+Writing Task 2,Building Paragraphs,What goes in the conclusion?,3,Restate position|No new ideas,,teach,654
+Writing Task 2,Coherence and Cohesion,What are linking words?,3,however|therefore|moreover,Cohesive device,teach,662
+Writing Task 2,Coherence and Cohesion,How does referencing work?,4,this trend|such measures|they,Referencing,teach,670
+Writing Task 2,Coherence and Cohesion,Why can too many linkers hurt?,4,Mechanical linking|Vary the position,Mechanical linking,teach,678
+Writing Task 2,Coherence and Cohesion,Review: Task 2,4,Position|Thesis statement|Hedging|Cohesive device|Task response,,review,686
+Speaking,Speaking Basics and Part 1,What are the three parts?,2,Interview|Long turn|Discussion,,teach,692
+Speaking,Speaking Basics and Part 1,How long should Part 1 answers be?,2,Answer then add reason|No one-word replies,,teach,700
+Speaking,Speaking Basics and Part 1,What is scored?,2,Fluency and coherence|Lexical resource|Grammatical range and accuracy|Pronunciation,Fluency|Fluency and coherence,teach,708
+Speaking,Speaking Basics and Part 1,How long is each Speaking part?,2,4 to 5 minutes|1 to 2 minutes|Long turn|Pronunciation,Long turn|Pronunciation,teach,935
+Speaking,Part 2 Long Turn,How do you use the minute?,3,Keyword notes|Cover the prompts,Cue card,teach,718
+Speaking,Part 2 Long Turn,How do you keep talking?,3,Past and present|Feelings|A short story,,teach,726
+Speaking,Part 2 Long Turn,What if you lose a word?,3,Describe it|Keep going,Circumlocution,teach,734
+Speaking,Part 3 Discussion,How do you extend an opinion?,3,Opinion|Reason|Example|Contrast,,teach,742
+Speaking,Part 3 Discussion,How do you speculate?,4,might|is likely to|I suppose,,teach,752
+Speaking,Part 3 Discussion,How do you buy thinking time?,3,Natural fillers|Ask to repeat,Discourse marker|Filler,teach,760
+Speaking,Sounding Clear,What is word stress?,2,Strong syllable|Meaning can change,Word stress,teach,768
+Speaking,Sounding Clear,What is intonation?,3,Voice up and down|Shows attitude,Intonation,teach,776
+Speaking,Sounding Clear,Do you need a native accent?,2,Any accent|Be easy to understand,,teach,784
+Speaking,Sounding Clear,What are rhythm and connected speech?,3,Sentence stress|Rhythm|Connected speech|Chunking,,teach,941
+Speaking,Sounding Clear,Review: speaking,3,Cue card|Circumlocution|Discourse marker|Word stress|Fluency,,review,792
+Test Day,Final Preparation,How do you practise well?,4,Timed full tests|Error log|Little and often,Error log,teach,798
+Test Day,Final Preparation,What do you bring?,4,Same ID as booking|Arrive early|Check centre rules,,teach,806
+Test Day,Final Preparation,What happens after results?,4,Two-year guide|One Skill Retake|Retake within 60 days,One Skill Retake,teach,814
+Test Day,Final Preparation,How do Enquiry on Results and retakes work?,4,Enquiry on Results|6 weeks|Original TRF|Same mode,Enquiry on Results,teach,947
+Test Day,Final Preparation,Review: exam day,4,Error log|One Skill Retake|Word limit|Overview|Position,,review,822

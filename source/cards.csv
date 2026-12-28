@@ -1,0 +1,956 @@
+id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,explanation
+1,1,true_false,preview,2,IELTS Academic tests four skills.,,true,,,"True. Listening, Reading, Writing and Speaking."
+2,1,multiple_choice,main,,Who usually takes IELTS Academic?,University applicants|Work migrants|Job apprentices,0,,,IELTS Academic suits university applicants; work migrants and job apprentices usually take General Training. It tests four skills.
+3,1,select_blank,exercise,2,The Academic test mainly checks ___.,Workplace chat|Study English|Survival phrases,1,,,"It checks Academic study English for university and registration, not mainly workplace chat or basic survival phrases."
+4,1,multi_select,exercise,2,Pick two of the four IELTS skills.,Reading|Speaking|Grammar|Spelling,0|1,,,Reading and Speaking are two of the four skills (with Listening and Writing). Grammar and Spelling sit inside other scores.
+5,1,multiple_choice,exercise,2,IELTS tests how many skills?,Two skills|Six skills|Four skills,2,,,"Four skills are tested: Listening, Reading, Writing and Speaking — not two or six."
+6,1,select_blank,exercise,2,IELTS Academic suits ___ study.,university|primary|driving,0,,,IELTS Academic is built for university study and professional registration — not primary school or driving tests.
+7,1,select_blank,exercise,2,IELTS is an international test of ___.,French|English|German,1,,,"IELTS tests English proficiency for study, work and migration — not French or German."
+8,1,multi_select,exercise,2,Who typically takes IELTS Academic?,University applicants|Registering nurses|Casual tourists|Sports coaches,0|1,,,Future university students and nurses registering abroad need Academic IELTS. Casual holidaymakers and sports coaches normally do not.
+9,1,true_false,preview,10,Writing lasts 60 minutes.,,true,,,True. Two tasks share the hour.
+10,1,match_pairs,main,,Match each skill with its time.,Listening↔About 30 minutes|Reading↔60 minutes|Writing↔60 minutes (two tasks)|Speaking↔11-14 minutes,,,,"Listening ~30 minutes, Reading 60 minutes, Writing 60 minutes (two tasks), Speaking 11-14 minutes."
+11,1,multiple_choice,exercise,10,About how long is the Listening test?,60 minutes|45 minutes|30 minutes,2,,,"Listening lasts about 30 minutes. Reading and Writing are 60 minutes, not 45 minutes."
+12,1,select_blank,exercise,10,Listening takes about ___ minutes.,30|60|45,0,,,The Listening recording runs for about 30 minutes (plus 2 min check on computer or 10 min transfer on paper where offered).
+13,1,multiple_choice,exercise,10,How long is the Academic Reading test?,45 minutes|60 minutes|90 minutes,1,,,"Academic Reading lasts 60 minutes, not 45 or 90 minutes."
+14,1,select_blank,exercise,10,You get ___ minutes for Academic Reading.,40|90|60,2,,,"Reading takes 60 minutes (one hour), with no extra time to copy answers."
+15,1,multiple_choice,exercise,10,How long is the Academic Writing test?,60 minutes|40 minutes|90 minutes,0,,,Writing lasts 60 minutes in total for both tasks — not 40 minutes (Task 2 guide alone) or 90 minutes.
+16,1,select_blank,exercise,10,Writing gives ___ minutes for both tasks.,40|60|80,1,,,You have 60 minutes for both Task 1 (~20 min) and Task 2 (~40 min).
+17,1,multiple_choice,exercise,10,How long is the Speaking interview?,25-30 minutes|5-8 minutes|11-14 minutes,2,,,Speaking takes 11-14 minutes in total — not 5-8 minutes or 25-30 minutes.
+18,1,select_blank,exercise,10,The shortest part is ___.,Speaking|Reading|Writing,0,,,Speaking is only 11-14 minutes.
+19,1,true_false,preview,20,IELTS can be taken on a computer.,,true,,,True. IELTS is offered on a computer at test centres. Check which formats your centre offers.
+20,1,multiple_choice,main,,Where is the Writing on Paper option offered?,All centres|Selected countries|Online tests,1,,,Writing on Paper is an option in the computer test in selected countries — not all centres or online. Check your centre.
+21,1,multiple_choice,exercise,20,What do you do in Writing on Paper?,Type essays|Speak answers|Handwrite tasks,2,,,You handwrite tasks on paper; you do not type essays or speak answers.
+22,1,multiple_choice,exercise,20,"With Writing on Paper, where do tasks appear?",On screen|On audio|In booklet,0,,,Writing tasks appear on screen while you write on paper — not on audio or in a printed folder.
+23,1,select_blank,exercise,20,Writing on Paper is inside the ___ test.,Speaking|computer|Listening,1,,,"It is an option inside the computer test, for the Writing part only."
+24,1,multiple_choice,exercise,20,"Before booking a test format, you should?",Assume paper|Buy notebooks|Check centre,2,,,Always check centre options first. Never assume paper exists locally or buy lined notebooks (centres supply answer sheets).
+25,1,select_blank,exercise,20,Writing on Paper is available in ___ countries.,selected|all test|only two,0,,,Only selected countries offer it — not all test countries and not only two.
+26,1,multiple_choice,exercise,20,Who confirms your local test format options?,Other candidates|Test centre|Travel agent,1,,,Your test centre confirms exact local options; another candidate or a travel agent may have outdated details.
+27,2,true_false,preview,28,A band score runs from 1 to 9.,,true,,,True. Halves such as 6.5 exist.
+28,2,multiple_choice,main,,How is your overall band score calculated?,Highest skill|Four-skill sum|Four-skill average,2,,,"Overall band: four-skill average, rounded to half bands or whole (.25 and .75 round up). Scale: 1 to 9."
+29,2,select_blank,exercise,28,The highest possible band score is ___.,9|10|12,0,,,The IELTS band scale ends at 9.
+30,2,multiple_choice,exercise,28,Which of these is a valid half band?,6.3|6.5|6.8,1,,,"Bands are reported only in whole or .5 steps, so 6.5 is valid while 6.3 and 6.8 are not."
+31,2,select_blank,exercise,28,Overall band is the ___ of four skills.,total|highest|average,2,,,It is the average.
+32,2,multiple_choice,exercise,28,Overall band averages round to the nearest?,Half band|Whole band|Tenth band,0,,,"Averages round to a half band or whole band (.25 rounds up to .5, .75 to next whole) — not a tenth band."
+33,2,select_blank,exercise,28,The active IELTS band scale starts at ___.,0.5|1|3,1,,,Active user bands run from 1 to 9 (0 means the test was not attempted).
+34,2,multiple_choice,exercise,28,An average of 6.25 rounds to which band?,6.0|6.2|6.5,2,,,A .25 decimal rounds up to the next half band (6.5) — not down to 6.0 and not to 6.2.
+35,2,true_false,preview,36,Listening and Reading each have 40 questions.,,true,,,True. Each answer is worth one mark.
+36,2,multiple_choice,main,,Each correct Listening or Reading answer earns?,One mark|Two marks|One band,0,,,"40 questions, one mark each; raw score becomes a band. No penalty for guessing — not two marks or one band."
+37,2,multiple_choice,exercise,36,How many questions are in Academic Reading?,30|40|50,1,,,Academic Reading has 40 questions in total — not 30 or 50.
+38,2,select_blank,exercise,36,Listening has ___ questions in total.,30|50|40,2,,,Listening has 40 questions (four parts of 10).
+39,2,select_blank,exercise,36,A wrong Reading answer loses ___.,no marks|one mark|half mark,0,,,"There is no penalty for guessing, so a wrong answer loses no marks."
+40,2,multiple_choice,exercise,36,If you are unsure of a Reading answer?,Leave blank|Best guess|Skip section,1,,,"Make a best guess because there is no negative marking. Leaving it blank guarantees zero, and skipping the section throws away later marks."
+41,2,select_blank,exercise,36,The raw score counts ___.,words written|minutes used|correct answers,2,,,Raw score means correct answers.
+42,2,select_blank,exercise,36,A Listening raw score is always out of ___.,40|30|50,0,,,Both Listening and Reading give a raw score out of 40.
+43,2,true_false,preview,44,Writing and Speaking use four criteria.,,true,,,True. Each criterion counts equally.
+44,2,multiple_choice,main,,What explains each Writing and Speaking band level?,Private notes|Public descriptors|Word lists,1,,,"Public descriptors (band descriptors), four criteria, equal weight — not private notes or word lists."
+45,2,multiple_choice,exercise,44,How many criteria score Writing and Speaking?,Three criteria|Five criteria|Four criteria,2,,,Both Writing and Speaking use four equal criteria — not three or five.
+46,2,select_blank,exercise,44,The four Writing criteria carry ___ weight.,equal|double|unequal,0,,,Each of the four criteria accounts for 25% (equal weight).
+47,2,select_blank,exercise,44,Official IELTS band descriptors are ___.,hidden|public|paid,1,,,Anyone can read the official band descriptors free online.
+48,2,multiple_choice,exercise,44,Which two skills are marked with band descriptors?,"Listening, Reading|Reading, Speaking|Writing, Speaking",2,,,Writing and Speaking use band descriptors; Listening and Reading use objective raw scores out of 40.
+49,2,select_blank,exercise,44,Read the public ___ to see band expectations.,descriptors|raw tables|answer keys,0,,,Band descriptors explain what examiners reward in Writing and Speaking; raw tables and answer keys are for Listening and Reading.
+50,2,select_blank,exercise,44,Equal weight means each criterion counts ___.,Half share|Same share|Double share,1,,,All four criteria carry the same share (25% each).
+51,2,true_false,preview,52,Each section of the test gets a band score.,,true,,,True. Four bands make the overall.
+52,2,multiple_choice,main,,Which skills convert a raw score to a band?,"Speaking, Writing|Reading, Writing|Listening, Reading",2,,,Listening and Reading convert raw scores out of 40 into bands; Speaking and Writing are scored using four equal criteria instead.
+53,2,multiple_choice,exercise,52,How are Speaking band scores decided?,Four criteria|Raw score|Answer count,0,,,"Speaking uses four equal criteria, not a raw score or an answer count out of 40."
+54,2,multiple_choice,exercise,52,What differs with the paper option?,Essay tasks|Writing method|Band scoring,1,,,"Only the writing method changes: you handwrite. Tasks, timing and scoring match the computer version."
+55,2,multiple_choice,exercise,52,What does an overall score of 6.5 represent?,65 marks|65 percent|Averaged band,2,,,"It is an averaged band on the 1-9 scale, not 65 raw marks or a 65 percent score."
+56,3,true_false,preview,57,A paraphrase keeps the meaning.,,true,,,True. Only the words change.
+57,3,multiple_choice,main,,Which sentence best paraphrases 'Costs rose'?,Prices increased.|Prices fell.|Costs held.,0,,,"Paraphrase: same meaning, new words ('Prices increased.', not 'fell' or 'held'). Spot it in questions."
+58,3,multiple_choice,exercise,57,New words for 'Many people'?,very few|large numbers|one person,1,,,"Same meaning, new words."
+59,3,multiple_choice,exercise,57,Best paraphrase of 'children'?,Older adults|Office workers|Young people,2,,,Young people matches 'children' closely; older adults and office workers refer to different age groups.
+60,3,multiple_choice,exercise,57,Question: 'cheap'. Paraphrase in text?,Inexpensive|Expensive|Ordinary,0,,,"Inexpensive means the same as cheap. Expensive is the opposite, and ordinary does not mention price."
+61,3,select_blank,exercise,57,Exam questions often ___ the text's exact words.,repeat|paraphrase|ignore,1,,,"Questions usually paraphrase the text so you must match meaning, not just identical wording."
+62,3,multiple_choice,exercise,57,Paraphrase 'pollute air':,Clean air|Move riders|Dirty air,2,,,'Dirty air' keeps the closest meaning. 'Clean air' reverses it; 'Move riders' changes the topic.
+63,3,select_blank,exercise,57,"Listen for meaning, not just exact ___.",words|tone|pace,0,,,Exact words are often paraphrased in IELTS recordings; meaning stays the same.
+64,3,true_false,preview,65,A synonym has a similar meaning.,,true,,,True. Such as big and large.
+65,3,multiple_choice,main,,Which synonym fits 'big problem' naturally?,wide problem|major problem|tall problem,1,,,"Synonyms help you swap a word, so check the fit: 'major problem', not 'wide' or 'tall problem'."
+66,3,multiple_choice,exercise,65,Best synonym for 'help' in an essay?,hinder|delay|assist,2,,,Assist means help. Hinder and delay slow progress instead.
+67,3,multiple_choice,exercise,65,Best academic synonym for 'show'?,demonstrate|conceal|ignore,0,,,"Demonstrate means show clearly. Conceal hides something, and ignore refuses to notice it."
+68,3,multiple_choice,exercise,65,Natural phrase for a large amount of rain?,strong rain|heavy rain|thick rain,1,,,"English collocates 'heavy' with rain, not strong or thick rain."
+69,3,multiple_choice,exercise,65,Which synonym fits 'make a decision'?,build|carry|reach,2,,,'Reach a decision' is natural academic English; build and carry do not collocate with decision.
+70,3,select_blank,exercise,65,"Before swapping in a synonym, check the ___.",fit|length|sound,0,,,A synonym must fit the grammar and surrounding words of the sentence.
+71,3,multi_select,exercise,65,Pick two synonyms meaning 'important'.,vital|key|minor|brief,0|1,,,"Vital and key mean important. Minor means small or unimportant, and brief means short in time."
+72,3,true_false,preview,73,'Increase' can be a noun or verb.,,true,,,True. Word forms change.
+73,3,multiple_choice,main,,Which is the noun form of 'pollute'?,polluting|pollution|polluted,1,,,Pollution is the noun from pollute. Nominalisation makes a noun from a verb and can change the sentence shape.
+74,3,multiple_choice,exercise,73,Which is the noun form of 'decide'?,decisive|decided|decision,2,,,"Decision is the noun. Decisive is an adjective, and decided is a past verb/adjective."
+75,3,multiple_choice,exercise,73,Which is the noun form of 'grow'?,growth|grown|growing,0,,,"Growth is the noun. Grown is a past verb form, and growing is an -ing form/adjective."
+76,3,select_blank,exercise,73,Noun from the verb 'analyse': ___.,analysed|analysis|analytic,1,,,Analysis is the noun; analysed is a verb form and analytic is an adjective.
+77,3,multiple_choice,exercise,73,Nominalisation of 'Prices increased':,priced increase|increasing price|price increase,2,,,A price increase turns the verb 'increased' into a noun phrase. 'Priced increase' and 'increasing price' are not nominalisations of that event.
+78,3,multiple_choice,exercise,73,Which pair belongs to one word family?,"produce, product|table, stable|pan, panda",0,,,Produce and product share the same root and meaning family. Table/stable and pan/panda only look alike by coincidence.
+79,3,multiple_choice,exercise,73,Change shape: 'The port expanded' → ___.,expanded port|port expansion|port expanding,1,,,'Port expansion' turns the verb 'expanded' into the noun 'expansion'. 'Expanded port' and 'port expanding' use participle forms.
+80,4,true_false,preview,81,'Evidence' supports a claim.,,true,,,True. It backs up ideas.
+81,4,match_pairs,main,,Match each word to its meaning.,analyse↔study closely|evidence↔proof|data↔facts collected|findings↔research results,,,,"Academic vocabulary for research: analyse, evidence, data, findings."
+82,4,multiple_choice,exercise,81,To analyse data means to?,Collect figures|Publish summary|Examine closely,2,,,Analyse means examine closely — not merely collect figures or publish a summary.
+83,4,select_blank,exercise,81,Scientists ___ the samples closely.,analyse|ignore|repeat,0,,,To analyse is to study samples carefully in detail.
+84,4,select_blank,exercise,81,Evidence means ___.,opinion|proof|rumour,1,,,Evidence supports claims.
+85,4,select_blank,exercise,81,There is strong ___ supporting this claim.,opinion|rumour|evidence,2,,,Strong evidence naturally collocates with supporting a claim; opinion and rumour do not prove it.
+86,4,select_blank,exercise,81,"In research, data are ___.",collected facts|personal views|early guesses,0,,,"Data are collected facts or figures, not personal views or early guesses."
+87,4,select_blank,exercise,81,The nationwide survey gathered ___.,rumours|data|guesses,1,,,Surveys collect data (structured facts and responses) — not rumours or guesses.
+88,4,select_blank,exercise,81,Research findings are the ___.,initial guesses|survey questions|study results,2,,,"Findings are study results, not initial guesses or survey questions."
+89,4,select_blank,exercise,81,The ___ suggest a clear link.,findings|causes|delays,0,,,Research findings suggest conclusions; causes and delays do not suggest links.
+90,4,true_false,preview,91,'Lead to' shows a result.,,true,,,"True. Cause first, effect after."
+91,4,multiple_choice,main,,'Smoking ___ heart disease.' Choose the verb.,results from|leads to|depends on,1,,,Cause→effect: 'leads to' (not 'results from' or 'depends on'). Also learn factor and impact.
+92,4,multiple_choice,exercise,91,"In an essay, a factor is?",Final result|Chart label|Key cause,2,,,A factor is one cause contributing to an outcome — not a final result or a chart label.
+93,4,select_blank,exercise,91,Cost is one ___ in choosing.,factor|lead|result,0,,,Factor means cause.
+94,4,select_blank,exercise,91,"In academic prose, 'impact' means ___.",origin|effect|method,1,,,"Impact means effect or influence, not origin or method."
+95,4,select_blank,exercise,91,Tourism has a big ___ on coastal towns.,affect|cause|impact,2,,,"We say 'have an impact on'. Affect is a verb, and cause does not fit the noun phrase here."
+96,4,select_blank,exercise,91,Chronic stress can ___ poor sleep.,lead to|result from|depend on,0,,,Stress (cause) leads to poor sleep (effect).
+97,4,multiple_choice,exercise,91,The phrase 'lead to' introduces?,The cause|The effect|The source,1,,,Lead to points forward to the effect — not backward to the cause or the source.
+98,4,select_blank,exercise,91,Severe floods often ___ heavy rain.,lead to|impact on|result from,2,,,Floods (effect) result from heavy rain (cause).
+99,4,multiple_choice,exercise,91,The phrase 'result from' introduces?,The cause|The effect|The trend,0,,,Result from points backward to the cause — not the effect or the trend.
+100,4,true_false,preview,101,A 'gradual' change happens slowly.,,true,,,True. Little by little.
+101,4,match_pairs,main,,Match each word to its meaning.,"increase↔go up|decline↔go down|significant↔large, important|gradual↔slow",,,,"Words for change: increase, decline, significant, gradual."
+102,4,multiple_choice,exercise,101,What does 'increase' mean?,Go down|Go up|Stay flat,1,,,"Increase means go up, not go down (decline) or stay flat (remain stable)."
+103,4,select_blank,exercise,101,Sales ___ from 10 to 20 units.,decline|drop|increase,2,,,"Moving from 10 to 20 goes up, so 'increase' fits."
+104,4,multiple_choice,exercise,101,What does 'decline' mean?,Go down|Go up|Level off,0,,,"Decline means go down, not go up (increase) or level off (stay steady)."
+105,4,select_blank,exercise,101,Numbers ___ from 80 to 30.,increase|decline|stabilise,1,,,Dropping from 80 to 30 is a decline.
+106,4,multiple_choice,exercise,101,A significant change is?,"Very small|Temporary|Large, notable",2,,,Significant means large and notable — not very small or merely temporary.
+107,4,select_blank,exercise,101,A jump from 2% to 40% is ___.,significant|minor|gradual,0,,,"Moving from 2% to 40% is a large, significant change."
+108,4,multiple_choice,exercise,101,What does 'gradual' mean?,Sudden|Slow|Sharp,1,,,Gradual means slow and step by step — not sudden or sharp.
+109,4,select_blank,exercise,101,"Slow, steady change over decades is ___.",sudden|dramatic|gradual,2,,,"Gradual describes slow, even change over time."
+110,4,true_false,preview,111,We say 'conduct research'.,,true,,,True. It is a natural pair.
+111,4,multiple_choice,main,,Which collocation sounds natural?,make progress|do progress|build progress,0,,,"Collocation = natural word pair: make progress (not do/build progress), conduct research, play a role."
+112,4,select_blank,exercise,111,Students ___ steady progress each term.,do|make|put,1,,,'Make progress' is the natural verb-noun collocation.
+113,4,multiple_choice,exercise,111,Which noun naturally follows 'make'?,research|a role|progress,2,,,"We say 'make progress', whereas we 'conduct research' and 'play a role'."
+114,4,select_blank,exercise,111,Teams ___ research on clean fuels.,conduct|make|play,0,,,"We 'conduct research', not make or play research."
+115,4,multiple_choice,exercise,111,Which noun naturally follows 'conduct'?,a role|research|progress,1,,,"We 'conduct research', not conduct a role or conduct progress."
+116,4,select_blank,exercise,111,Parents ___ a key role in education.,make|conduct|play,2,,,"We say 'play a role', not make or conduct a role."
+117,4,multiple_choice,exercise,111,Which noun naturally follows 'play'?,a role|research|progress,0,,,"We 'play a role', not play research or play progress."
+118,5,true_false,preview,119,A curriculum lists what schools teach.,,true,,,True. It is the course plan.
+119,5,match_pairs,main,,Match each word to its meaning.,tuition fees↔cost of teaching|curriculum↔subjects taught|literacy↔reading and writing,,,,"Education words: tuition fees, curriculum, literacy."
+120,5,select_blank,exercise,119,Tuition fees are ___.,exam scores|study costs|class rules,1,,,"Tuition fees are study costs paid for teaching, not exam scores or class rules."
+121,5,select_blank,exercise,119,University ___ are rising.,curriculum|literacy|tuition fees,2,,,Fees are costs.
+122,5,multiple_choice,exercise,119,What is a school curriculum?,Course content|Campus housing|Final grades,0,,,"A curriculum lists the course content taught, not campus housing or final grades."
+123,5,select_blank,exercise,119,Coding joined the school ___.,literacy|curriculum|tuition fees,1,,,Subjects form the curriculum.
+124,5,select_blank,exercise,119,Literacy refers to ___.,numeracy skill|sports fitness|reading skill,2,,,"Literacy is reading and writing skill, not numeracy skill or sports fitness."
+125,5,select_blank,exercise,119,Libraries help adult ___.,literacy|curriculum|tuition fees,0,,,Literacy is reading skill.
+126,5,true_false,preview,127,Cars release emissions.,,true,,,True. Gases from exhausts.
+127,5,match_pairs,main,,Match each word to its meaning.,emissions↔released gases|biodiversity↔variety of life|renewable energy↔power that renews,,,,"Environment words: emissions, biodiversity, renewable energy."
+128,5,select_blank,exercise,127,Emissions are ___.,carbon taxes|waste gases|solar panels,1,,,"Emissions are waste gases released into the air, not carbon taxes or solar panels."
+129,5,select_blank,exercise,127,Factories should cut ___.,biodiversity|literacy|emissions,2,,,Cut the gases.
+130,5,select_blank,exercise,127,Biodiversity means ___.,species variety|water quality|climate shift,0,,,"Biodiversity means species variety in an ecosystem, not water quality or climate shift."
+131,5,select_blank,exercise,127,Forests support rich ___.,emissions|biodiversity|curriculum,1,,,Forests hold many species.
+132,5,multiple_choice,exercise,127,Which is a renewable energy source?,Natural gas|Crude oil|Solar power,2,,,Solar power renews naturally; natural gas and crude oil are finite fossil fuels.
+133,5,select_blank,exercise,127,Wind gives ___.,renewable energy|emissions|biodiversity,0,,,Wind renews itself.
+134,5,true_false,preview,135,Automation means machines doing tasks.,,true,,,True. Less human work.
+135,5,match_pairs,main,,Match each word to its meaning.,automation↔machines do tasks|artificial intelligence↔machines that learn|privacy↔control over personal information,,,,"Technology words: automation, artificial intelligence, privacy."
+136,5,multiple_choice,exercise,135,Automation mainly replaces?,Ethical judgement|Routine tasks|Personal advice,1,,,Automation replaces routine tasks with machines; ethical judgement and personal advice rely more on humans.
+137,5,select_blank,exercise,135,Factory ___ cut manual jobs.,privacy|literacy|automation,2,,,Machines do tasks.
+138,5,multiple_choice,exercise,135,Which example uses artificial intelligence?,Smart chatbot|Electric kettle|Manual bicycle,0,,,A smart chatbot learns patterns from data. Electric kettles and manual bicycles use simple circuits or mechanics.
+139,5,select_blank,exercise,135,The abbreviation 'AI' stands for ___.,automated input|artificial intelligence|applied interface,1,,,"AI stands for artificial intelligence (machines that learn), not automated input or applied interface."
+140,5,multiple_choice,exercise,135,Online privacy mainly protects?,System uptime|Battery life|Personal data,2,,,"Privacy protects personal data, not system uptime or battery life."
+141,5,select_blank,exercise,135,Cameras raise ___ concerns.,privacy|automation|obesity,0,,,Cameras can watch people.
+142,5,true_false,preview,143,A sedentary job involves much sitting.,,true,,,True. Little movement.
+143,5,match_pairs,main,,Match each word to its meaning.,obesity↔very high body fat|sedentary↔sitting a lot|public health↔health of communities,,,,"Health words: obesity, sedentary, public health."
+144,5,select_blank,exercise,143,Obesity describes ___.,poor sleep|excess fat|weak vision,1,,,"Obesity means excess body fat that raises health risks, not poor sleep or weak vision."
+145,5,select_blank,exercise,143,Fast food is linked to ___.,literacy|privacy|obesity,2,,,Diet affects weight.
+146,5,multiple_choice,exercise,143,A sedentary lifestyle means a person?,Sits often|Walks daily|Trains weekly,0,,,"Sedentary means sits often with little movement, not walks daily or trains weekly."
+147,5,select_blank,exercise,143,Long office desk work is often ___.,active|sedentary|balanced,1,,,"Desk work keeps you sitting, so it is sedentary."
+148,5,select_blank,exercise,143,Public health focuses on ___.,private clinics|dental tools|whole communities,2,,,Public health protects whole communities rather than just private clinics or dental tools.
+149,5,select_blank,exercise,143,Vaccines are a ___ tool.,public health|privacy|curriculum,0,,,They protect communities.
+150,5,true_false,preview,151,Urbanisation means cities growing.,,true,,,True. More people in towns.
+151,5,match_pairs,main,,Match each word to its meaning.,"urbanisation↔growth of cities|infrastructure↔roads, pipes, power|ageing population↔more older people",,,,"City and society words: urbanisation, infrastructure, ageing population."
+152,5,select_blank,exercise,151,Urbanisation means ___.,rural growth|city growth|trade growth,1,,,Urbanisation is city growth as people move from rural areas to towns.
+153,5,select_blank,exercise,151,Rapid ___ crowds cities.,literacy|obesity|urbanisation,2,,,Cities grow.
+154,5,multiple_choice,exercise,151,City infrastructure includes?,Roads and pipes|Retail brands|Local accents,0,,,Infrastructure covers physical systems like roads and pipes — not retail brands or local accents.
+155,5,select_blank,exercise,151,Old ___ needs repair.,privacy|infrastructure|biodiversity,1,,,Roads and pipes age.
+156,5,multiple_choice,exercise,151,An ageing population has?,More newborns|Fewer retirees|More elderly,2,,,An ageing population has a growing share of elderly people — not more newborns or fewer retirees.
+157,5,select_blank,exercise,151,An ___ needs extra healthcare funding.,ageing population|urban expansion|early initiative,0,,,An ageing population places higher demand on healthcare and pensions.
+158,5,true_false,preview,159,Topic words make ideas precise.,,true,,,True. Name the exact thing.
+159,5,multiple_choice,main,,Which topic word paraphrases 'gas output'?,curriculum|emissions|literacy,1,,,Emissions means gases released into the air; curriculum is school subjects and literacy is reading skill.
+160,5,multiple_choice,exercise,159,Which topic word paraphrases 'city growth'?,biodiversity|infrastructure|urbanisation,2,,,Urbanisation means cities growing; biodiversity is species variety and infrastructure is roads and pipes.
+161,5,multiple_choice,exercise,159,'Play a role' is an example of a?,collocation|word family|paraphrase,0,,,"Play a role is a natural word pair (collocation), not a word family or paraphrase."
+162,5,multiple_choice,exercise,159,The subjects a school teaches form its?,literacy|curriculum|emissions,1,,,Curriculum lists the subjects taught; literacy is reading/writing ability and emissions are gases.
+163,5,match_pairs,exercise,159,Match each test term with its meaning.,IELTS↔international English test|Band score↔result from 1 to 9|Raw score↔correct answers out of 40|Band descriptors↔public marking tables,,,,Each term goes with its short meaning.
+164,5,match_pairs,exercise,159,Match each rewording term to its meaning.,Paraphrase↔same idea reworded|Synonym↔similar word|Nominalisation↔verb made noun|Word family↔words sharing a root|Academic vocabulary↔common study words,,,,Each term goes with its short meaning.
+165,5,match_pairs,exercise,159,Match each word-building term with its meaning.,Collocation↔natural word pair|Nominalisation↔verb turned into noun|Academic vocabulary↔cross-subject study words|Topic word↔theme-specific noun,,,,Each term goes with its short meaning.
+166,6,true_false,preview,167,'Because it rained' needs more words.,,true,,,True. It cannot stand alone.
+167,6,multiple_choice,main,,Complex sentence?,I stayed.|We waited.|Stay if it rains.,2,,,Complex sentence: 'Stay if it rains.' pairs a main clause with a subordinate clause. The others are simple sentences.
+168,6,multiple_choice,exercise,167,A main clause can always?,Stand alone|Join nothing|Drop verb,0,,,A main clause forms a complete sentence on its own; it can join other clauses and still needs its verb.
+169,6,multiple_choice,exercise,167,Main clause in 'I left because it rained'?,because it|I left|it rained,1,,,I left stands alone as the main clause; because it is incomplete and it rained is inside the subordinate clause.
+170,6,select_blank,exercise,167,"___ it was late, we stayed.",Because of|Despite|Although,2,,,Although starts a subordinate clause.
+171,6,multiple_choice,exercise,167,Subordinate clause:,when it ends|it ended|arrive early,0,,,'When it ends' is a subordinate clause (cannot stand alone). 'It ended' and 'arrive early' are complete.
+172,6,multiple_choice,exercise,167,Which word starts a subordinate clause?,however|because|finally,1,,,Because is a subordinating conjunction. However and finally are linking adverbs that cannot create a dependent clause.
+173,6,order,exercise,167,"Order this complex sentence, first to last.",we stayed|because|the rain|started,,,,Main clause ('we stayed') followed by subordinate clause ('because the rain started').
+174,6,true_false,preview,175,'Who' can describe a person.,,true,,,True. The man who called.
+175,6,multiple_choice,main,,'The city ___ I live is small.',who|which|where,2,,,"A relative clause uses who, which, that to add detail. 'Where' works for places."
+176,6,select_blank,exercise,175,The student ___ won smiled.,who|which|where,0,,,Who for people.
+177,6,select_blank,exercise,175,Add detail: the car ___ broke is old.,who|which|when,1,,,Which adds detail about things.
+178,6,multiple_choice,exercise,175,Which relative pronoun refers to a thing?,who|whom|that,2,,,That (or which) refers to things. Who and whom refer to people.
+179,6,multiple_choice,exercise,175,What job does a relative clause perform?,Adds detail|States result|Links essays,0,,,A relative clause adds noun detail (e.g. the bus that broke down) — it does not state a result or link paragraphs.
+180,6,order,exercise,175,"Order this relative clause, first to last.",the teacher|who helped me|moved|abroad,,,,Place the relative clause ('who helped me') right after its noun ('the teacher').
+181,6,select_blank,exercise,175,Cities ___ grow fast need water.,who|that|where,1,,,That adds detail about cities.
+182,6,true_false,preview,183,'If it rains' sets a condition.,,true,,,True. It is an if clause.
+183,6,multiple_choice,main,,What does a real conditional describe?,Impossible wish|Past regret|Likely event,2,,,"Real condition: a likely event (if + present, will). Unreal: an impossible wish ('If I were rich, I would...')."
+184,6,select_blank,exercise,183,"Real condition: 'If you study, you ___ improve.'",will|would have|did,0,,,Real condition: will.
+185,6,multiple_choice,exercise,183,Real?,If I flew|If it rains|If cats talked,1,,,Rain is possible. A flying person and talking cats are not.
+186,6,select_blank,exercise,183,"Unreal condition: 'If I ___ rich, I would travel.'",am|will be|were,2,,,Unreal condition uses were.
+187,6,select_blank,exercise,183,"Unreal condition: 'If cars flew, roads ___ be empty.'",would|will|are,0,,,Unreal condition: would.
+188,6,select_blank,exercise,183,'If I were mayor' is ___.,real|unreal|past fact,1,,,The speaker is not mayor.
+189,6,order,exercise,183,"Order this conditional sentence, first to last.",if costs rise|fewer people|will drive|to work,,,,"Condition first ('if costs rise'), then the result ('fewer people will drive to work')."
+190,6,true_false,preview,191,Passive voice puts the receiver of the action first.,,true,,,"True. In 'The glass is recycled', the receiver ('the glass') comes first."
+191,6,multiple_choice,main,,Which sentence uses the passive voice?,We recycle.|Recycle it.|It's recycled.,2,,,"Passive voice: action over actor, be plus past participle ('It's recycled', not active or imperative)."
+192,6,multiple_choice,exercise,191,Passive voice combines 'be' plus a?,past participle|singular noun|present verb,0,,,"Passive needs be + past participle (e.g. is heated), not a singular noun or present base verb."
+193,6,select_blank,exercise,191,Passive: the bridge ___ built in 1900.,did|was|has,1,,,Be plus past participle: was built.
+194,6,select_blank,exercise,191,Passive: coffee is ___ in Brazil.,grow|grows|grown,2,,,Be plus past participle: is grown.
+195,6,multiple_choice,exercise,191,Use the passive voice when the doer:,Matters little|Named first|Acts directly,0,,,Use passive when the doer matters little or is unknown — not when named first or acting directly.
+196,6,multiple_choice,exercise,191,Passive verb for 'They make cars'?,make|are made|are making,1,,,'are made' is passive (be + past participle). 'make' is active simple; 'are making' is active continuous.
+197,6,order,exercise,191,"Order this passive sentence, first to last.",the beans|are|dried|in the sun,,,,Receiver ('the beans') + 'are' + past participle ('dried') + phrase ('in the sun').
+198,7,true_false,preview,199,Use 'an' before a vowel sound.,,true,,,"True. An hour, an apple."
+199,7,multiple_choice,main,,Which is correct?,a university|a hour|an university,0,,,"Use a or an for one unnamed thing, by sound. Use the article 'the' for a known thing. General plurals take no article."
+200,7,select_blank,exercise,199,First mention: she is ___ engineer.,an|a|the,0,,,"'Engineer' starts with a vowel sound and is a first mention, so use 'an' — not 'a' or 'the'."
+201,7,select_blank,exercise,199,The journey took ___ hour by train.,a|an|no article,1,,,"'Hour' begins with a vowel sound (silent h), so it needs 'an'."
+202,7,select_blank,exercise,199,___ sun is hot.,A|An|The,2,,,Only one sun: the.
+203,7,select_blank,exercise,199,I saw a dog. ___ dog barked.,The|An|A,0,,,Already known: the.
+204,7,select_blank,exercise,199,General plural nouns take ___.,a/an|no article|the only,1,,,General plurals like 'Dogs are loyal' take no article — not a/an or the only.
+205,7,multiple_choice,exercise,199,Which general plural is correct?,A cities|The cities|Cities,2,,,'Cities' takes no article for general plurals. 'A cities' is wrong; 'The cities' names specific ones.
+206,7,true_false,preview,207,Singular subjects take singular verbs.,,true,,,True. It is agreement.
+207,7,multiple_choice,main,,'The number of cars ___.',is rising|are rising|rise,0,,,"'The number' is singular, so 'is rising'. Plural words such as 'figures' and 'data' usually take plural verbs."
+208,7,select_blank,exercise,207,Plural subject: the data ___ clear trends.,shows|show|is shown,1,,,"When treated as plural (like facts/figures), 'data' takes the plural verb 'show' — not singular 'shows' or passive 'is shown'."
+209,7,select_blank,exercise,207,Singular subject: each student ___ one.,have|having|has,2,,,Singular verb: each takes has.
+210,7,select_blank,exercise,207,Plural verb: many people ___ in cities.,live|lives|living,0,,,People takes plural.
+211,7,select_blank,exercise,207,Singular verb: water ___ essential.,are|is|be,1,,,Singular verb for water.
+212,7,multiple_choice,exercise,207,"Agreement, right one?",Figures is|Figure are|Figures are,2,,,Plural verb with figures.
+213,7,multiple_choice,exercise,207,Agreement: 'The price of houses ___.',has risen|have risen|are risen,0,,,"The subject is singular 'price' (not 'houses'), so it takes singular 'has risen' — not plural 'have risen' or 'are risen'."
+214,7,true_false,preview,215,We say 'some advice'.,,true,,,True. Advice has no plural.
+215,7,multiple_choice,main,,Which is correct?,many informations|much information|an information,1,,,"An uncountable noun has no plural: information, research, advice. Use much or some."
+216,7,select_blank,exercise,215,Give me some ___.,advices|an advice|advice,2,,,Advice has no plural.
+217,7,multiple_choice,exercise,215,Which noun phrase is correct?,some advice|an advice|two advices,0,,,"Advice is uncountable, so say 'some advice' (or 'a piece of advice'). Never use 'an advice' or plural 'two advices'."
+218,7,select_blank,exercise,215,Recent ___ shows this.,researches|research|a research,1,,,Research has no plural.
+219,7,select_blank,exercise,215,There is ___ research on this.,many|several|much,2,,,Uncountable takes much.
+220,7,select_blank,exercise,215,The website has useful ___.,information|informations|an information,0,,,Information has no plural.
+221,7,multiple_choice,exercise,215,Which is right?,fewer informations|less information|few information,1,,,Uncountable takes less.
+222,7,true_false,preview,223,A comma alone cannot join sentences.,,true,,,True. That is an error.
+223,7,multiple_choice,main,,Which fixes a comma splice correctly?,Another comma|No space|Full stop,2,,,"A comma splice joins two sentences with only a comma: use a full stop, semicolon or connector, never another comma or no space."
+224,7,select_blank,exercise,223,"In 'Rain fell, I left', the ___ splices clauses.",full stop|comma|verb,1,,,"A comma alone between two full sentences creates a comma splice — fix it with a full stop, semicolon or connector."
+225,7,select_blank,exercise,223,"Fix comma splice: 'It rained, ___ we left.'",then|so|also,1,,,'So' is a coordinating connector joining two sentences correctly; 'then' and 'also' are adverbs that leave a comma splice.
+226,7,multiple_choice,exercise,223,"In a comma splice, a full stop?",Joins clauses|Adds comma|Splits sentences,2,,,A full stop splits sentences into two complete thoughts; it does not join clauses or add another comma.
+227,7,select_blank,exercise,223,"Join correctly: 'Go, ___ wait.'",but|then|or not,0,,,"'But' is a coordinating conjunction joining the two clauses cleanly; 'then' leaves a splice, and 'or not' breaks the meaning."
+228,7,select_blank,exercise,223,"Fix the splice: prices rose, ___ sales fell.",however|but|therefore,1,,,'But' is a coordinating conjunction showing contrast cleanly after a comma; 'however' and 'therefore' leave a comma splice.
+229,7,select_blank,exercise,223,Fix comma splice: 'Rain fell___ I ran.',",|, then|.",2,,,"A full stop (.) separates the two sentences cleanly (a semicolon also works). A bare comma or ', then' keeps the splice."
+230,7,true_false,preview,231,Accurate grammar helps your score.,,true,,,True. It is a criterion.
+231,7,multiple_choice,main,,Which grammar structure is 'the tree that fell'?,relative clause|comma splice|passive voice,0,,,"It is a relative clause ('that fell' adds detail about 'tree'), not a comma splice or passive voice."
+232,7,select_blank,exercise,231,'Rice is eaten daily' is an example of ___.,comma splice|passive voice|relative clause,1,,,Passive voice uses be + past participle ('is eaten').
+233,7,multiple_choice,exercise,231,What kind of noun is 'advice'?,countable noun|proper noun|uncountable noun,2,,,Advice is an uncountable noun with no plural — not a countable noun or proper noun.
+234,7,multiple_choice,exercise,231,"What error is 'It rained, we left'?",comma splice|wrong article|subject verb,0,,,Joining two full sentences with only a comma is a comma splice — not a wrong article or subject-verb error.
+235,7,match_pairs,exercise,231,Match each grammar term to its short meaning.,Complex sentence↔main plus dependent clause|Subordinate clause↔cannot stand alone|Relative clause↔adds noun detail|Conditional sentence↔describes an 'if' situation|Passive voice↔receiver comes first,,,,Each term goes with its short meaning.
+236,8,true_false,preview,237,Listening has four parts.,,true,,,True. Ten questions each.
+237,8,match_pairs,main,,Match each part with its type.,Part 1↔Everyday conversation|Part 2↔Everyday talk|Part 3↔Study discussion|Part 4↔Lecture,,,,"Everyday conversation, everyday talk, study discussion, then a lecture."
+238,8,multiple_choice,exercise,237,Listening Part 1 is usually what?,Academic lecture|Everyday chat|Workplace speech,1,,,Listening Part 1 is an everyday chat between two people — not an academic lecture (Part 4) or an everyday monologue (Part 2).
+239,8,media_card,exercise,237,Listening: what kind of talk is this?,Academic lecture|Student discussion|Everyday conversation,2,,listen_24bef6e167.mp3,"Two people arrange a restaurant booking — an everyday conversation, not an academic lecture or student discussion."
+240,8,multiple_choice,exercise,237,Listening Part 2 features mainly?,One speaker|Two speakers|Four speakers,0,,,Listening Part 2 is a monologue by one speaker — not two speakers (Part 1) or four speakers (Part 3).
+241,8,media_card,exercise,237,Listening: this speaker gives a?,Study discussion|Everyday talk|Academic lecture,1,,listen_e43b37f62c.mp3,"One person describes a local sports centre — an everyday talk, not a study discussion or academic lecture."
+242,8,multiple_choice,exercise,237,Listening Part 3 is usually a?,Booking call|Solo speech|Study discussion,2,,,Part 3 is a study discussion between students and/or a tutor — not a booking phone call (Part 1) or formal solo speech (Part 4).
+243,8,media_card,exercise,237,Listening: these speakers are having a?,Study discussion|Booking call|Solo monologue,0,,listen_4c8364c32e.mp3,"Students talk about an assignment — a study discussion, not a booking call or solo monologue."
+244,8,multiple_choice,exercise,237,Listening Part 4 is usually a?,Phone call|Academic lecture|Seminar chat,1,,,Part 4 is a solo academic lecture — not an everyday phone call (Part 1) or group seminar chat (Part 3).
+245,8,media_card,exercise,237,Listening: which part sounds like this?,Part 1|Part 2|Part 4,2,,listen_d56fea6f11.mp3,"One speaker explains coral reefs — a Part 4 lecture, not a Part 1 booking or Part 2 tour talk."
+246,8,true_false,preview,247,The recording is played once.,,true,,,True. Stay focused.
+247,8,multiple_choice,main,,Before the Listening audio begins?,Read questions|Check spelling|Draft answers,0,,,Audio plays once; answers come in order. Read questions first — not checking spelling or drafting yet.
+248,8,multiple_choice,exercise,247,How many times is Listening audio played?,Twice only|Once only|Three times,1,,,IELTS Listening audio is played once only — never twice or three times.
+249,8,select_blank,exercise,247,Each Listening recording is played ___.,twice|in loops|once,2,,,You hear every Listening recording once only.
+250,8,multiple_choice,exercise,247,Reading questions before listening helps you?,Predict answers|Replay clips|Skip audio,0,,,Reading ahead lets you predict answers. You cannot replay clips or skip audio in the real test.
+251,8,media_card,exercise,247,Preview time starts. For upcoming questions?,Check old|Underline keywords|Close booklet,1,,listen_7ab8dfd9a8.mp3,Use preview time to underline keywords in upcoming questions — do not review past items or close the booklet.
+252,8,multiple_choice,exercise,247,Listening answers usually appear?,Reverse order|Random order|Spoken order,2,,,Questions follow the spoken order of the recording — not reverse order or random order.
+253,8,select_blank,exercise,247,Listening answers follow the recording's ___.,order|speed|accent,0,,,Questions progress in the same order as the audio.
+254,8,true_false,preview,255,Going over the word limit loses the mark.,,true,,,True. Count your words.
+255,8,multiple_choice,main,,Max 2 words: 'old green door'?,Valid|Too long|Needs hyphen,1,,,No more than two words: 'old green door' is three. The task instructions give the limit. Hyphenated words count once.
+256,8,multiple_choice,exercise,255,Writing three words when limited to two?,Half mark|Full mark|Zero marks,2,,,Over the word limit earns zero marks — never a half mark or full mark.
+257,8,multiple_choice,exercise,255,"In word limits, 'check-in' counts as?",One word|Two words|Three words,0,,,"Hyphenated words like 'check-in' count as one word, not two or three words."
+258,8,select_blank,exercise,255,A hyphenated word counts as ___.,two|one|three,1,,,It is one word.
+259,8,media_card,exercise,255,NO MORE THAN TWO WORDS: where to park?,library|bike area|car park,2,,listen_71c112949c.mp3,"The speaker specifies the car park ('behind the library'). Library is the landmark, and bike area is not stated."
+260,8,multiple_choice,exercise,255,Two-word limit: 'part-time job'?,Valid|Too long|Missing word,0,,,"'Part-time' is hyphenated (1 word), so 'part-time job' is 2 words (valid) — not too long or missing a word."
+261,8,multiple_choice,exercise,255,Where is the exact word limit printed?,Cover page|Task instructions|Answer sheet,1,,,The task instructions state the exact word limit for each block — not just the cover page or answer sheet.
+262,9,true_false,preview,263,A completion task has gaps.,,true,,,True. You add the missing words.
+263,9,multiple_choice,main,,What does a completion task ask you to do?,Label plans|Pair options|Fill gaps,2,,,"A completion task asks you to fill gaps in forms, notes, tables or sentences — not label plans or pair options."
+264,9,multiple_choice,exercise,263,Which is a Listening completion task?,Table gaps|Map labels|Choice items,0,,,Filling table gaps is completion; map labels and choice items are separate task types.
+265,9,media_card,exercise,263,Name on the form?,Leigh|Lee|Lea,1,,listen_372c2ae14c.mp3,"The speaker spells L-E-E (Lee), not Leigh or Lea."
+266,9,media_card,exercise,263,Note completion: meeting day?,Thursday|Monday|Tuesday,2,,listen_d5fa59c0c7.mp3,"The speaker says Tuesday, not Thursday or Monday."
+267,9,media_card,exercise,263,Table completion: ticket price?,12 pounds|20 pounds|2 pounds,0,,listen_80c6b20448.mp3,"The speaker states twelve pounds (12 pounds), not 20 pounds or 2 pounds."
+268,9,select_blank,exercise,263,Finishing 'The museum opens...' is ___ completion.,table|sentence|map,1,,,Ending an unfinished sentence is sentence completion.
+269,9,multiple_choice,exercise,263,Which format uses bulleted outline gaps?,Forms|Essays|Notes,2,,,Note completion uses bulleted outline notes with gaps — not full forms or essays.
+270,9,multiple_choice,exercise,263,A sentence-completion word must always fit?,The grammar|Page width|Line break,0,,,"The word must fit the grammar of the completed sentence, not page width or line break."
+271,9,multiple_choice,exercise,263,What does a Listening form task record?,Essay points|Key details|Full scripts,1,,,"Forms collect factual key details like names, dates and prices — not essay points or full scripts."
+272,9,true_false,preview,273,Multiple choice gives options.,,true,,,True. You pick from them.
+273,9,multiple_choice,main,,What do you do in a matching task?,Fill blanks|Label maps|Pair items,2,,,"Matching pairs items from two lists. In multiple choice, the right option usually rewords what you hear."
+274,9,media_card,exercise,273,Choice question: which activity does she pick?,Swimming|Tennis|Yoga,0,,listen_47fe9e91d1.mp3,"She rejects tennis because courts are full, does not pick yoga, and joins swimming."
+275,9,multiple_choice,exercise,273,"Before audio plays in multiple choice, read?",Option A|All options|Last item,1,,,Read all options carefully so you spot distractors; reading Option A only or the last item misses alternatives.
+276,9,media_card,exercise,273,Match Tom to his assigned task.,Slides|Budget|Interviews,2,,listen_9826406a28.mp3,"Tom handles the interviews; Maya does the slides, and the budget is not assigned to Tom."
+277,9,multiple_choice,exercise,273,What do matching list tasks always connect?,Related pairs|Blank notes|Map routes,0,,,Matching tasks connect related pairs from two lists — not blank notes or map routes.
+278,9,select_blank,exercise,273,Multiple ___ lists several options per question.,matching|choice|completion,1,,,"Multiple choice presents several options (usually one correct answer, sometimes 'choose two')."
+279,9,multiple_choice,exercise,273,Correct multiple-choice options often use?,Audio words|Unrelated facts|New wording,2,,,"Correct options usually paraphrase the audio using new wording. Exact audio words are often distractors, and unrelated facts are wrong."
+280,9,true_false,preview,281,Maps test direction words.,,true,,,True. Such as left and opposite.
+281,9,multiple_choice,main,,"On a Listening map task, find what first?",Start point|North arrow|Scale bar,0,,,"Map labelling: locate start point first, then follow direction words (left, opposite, beyond). Not north arrow or scale first."
+282,9,media_card,exercise,281,Listening: where is the café?,Behind library|Opposite library|Inside library,1,,listen_e232cb767d.mp3,The speaker says opposite the library (facing it) — not behind the library or inside the library.
+283,9,media_card,exercise,281,Listening: where is the information desk?,On right|Upstairs ahead|On left,2,,listen_352cd9f50d.mp3,The speaker says it is on your left — not on the right or upstairs ahead.
+284,9,select_blank,exercise,281,'Opposite' means ___.,facing|under|far from,0,,,It faces the other.
+285,9,select_blank,exercise,281,'Beyond the gym' means ___.,before it|past it|inside it,1,,,Past the gym.
+286,9,select_blank,exercise,281,Mark the ___ point before listening.,end|middle|start,2,,,Begin at the start.
+287,9,multiple_choice,exercise,281,Which word signals map direction?,adjacent|frequent|moderate,0,,,Adjacent means next to (a direction word). Frequent and moderate describe rate or degree.
+288,10,true_false,preview,289,Speakers sometimes change their answer.,,true,,,True. Listen to the end.
+289,10,media_card,main,,What final meeting time do they agree on?,2 pm|3 pm|4 pm,1,,listen_82636e3eb2.mp3,"Distractor: speaker corrects themselves (2 pm → 3 pm, not 4 pm). Wait for the final answer."
+290,10,media_card,exercise,289,Which trip day is the final answer?,Wednesday|Monday|Friday,2,,listen_0523026c3a.mp3,Wednesday is corrected to Friday; Monday is never given.
+291,10,media_card,exercise,289,Which room number is final?,Room 16|Room 60|Room 6,0,,listen_0949ee5c96.mp3,Room 60 is corrected to Room 16; Room 6 is never mentioned.
+292,10,multiple_choice,exercise,289,"When a speaker says 'actually', expect?",A summary|A correction|A repeat,1,,,'Actually' typically introduces a correction to what was just said — not a summary or simple repeat.
+293,10,select_blank,exercise,289,Wait for the speaker's ___ answer.,first|earliest|final,2,,,"Speakers often correct themselves, so only the final answer counts."
+294,10,media_card,exercise,289,Listening final answer: what will she order?,Tea|Coffee|Juice,0,,listen_5d9352e2f0.mp3,"She says 'coffee' first, then corrects herself to tea; juice is never mentioned."
+295,10,multiple_choice,exercise,289,What should you assume about a first answer?,Always final|May change|Never counts,1,,,It may change via self-correction. Assuming always final falls for distractors; never counts is too extreme when no correction follows.
+296,10,true_false,preview,297,'Moving on' starts a new point.,,true,,,True. It is a signpost.
+297,10,match_pairs,main,,Match each phrase to its job.,Moving on↔new topic|In contrast↔difference|To sum up↔summary,,,,"Signposting phrases: moving on, in contrast, to sum up."
+298,10,media_card,exercise,297,"After 'moving on', what comes next?",Summary|Example|New topic,2,,listen_5c41b354b3.mp3,'Moving on' opens a new topic — not a summary ('to sum up') or an example ('for instance').
+299,10,select_blank,exercise,297,'Moving on' signals a ___.,new topic|short summary|main contrast,0,,,It tells listeners the talk is shifting to a new topic.
+300,10,media_card,exercise,297,"After 'in contrast', expect?",A summary|A difference|An example,1,,listen_8fc49b86b2.mp3,'In contrast' marks a difference — not a summary or an example.
+301,10,select_blank,exercise,297,'In contrast' signals ___.,agreement|order|difference,2,,,A difference follows.
+302,10,media_card,exercise,297,"After 'to sum up', what follows?",A summary|New topic|A contrast,0,,listen_0e20cb81e5.mp3,'To sum up' opens a summary — not a new topic or a contrast.
+303,10,multiple_choice,exercise,297,Signpost opening the closing recap?,Moving on|Summing up|In contrast,1,,,"'Summing up' (or 'To sum up') opens a summary — 'Moving on' shifts topic, and 'In contrast' signals difference."
+304,10,true_false,preview,305,Spelling errors can lose marks.,,true,,,True. Spell carefully.
+305,10,media_card,main,,Which dictated surname did you hear?,Gray|Greg|Grey,2,,listen_025cf5b875.mp3,"G-R-E-Y. Dictated letters, dates and numbers, plural endings: write exactly. Take care: 15 and 50 sound alike."
+306,10,media_card,exercise,305,Which dictated name did you hear?,Kay|Key|Gay,0,,listen_024f881916.mp3,"The speaker spells K-A-Y (Kay), not Key or Gay."
+307,10,media_card,exercise,305,Which fee amount did you hear?,50 dollars|15 dollars|55 dollars,1,,listen_4d6eeb71ec.mp3,You hear fifteen (15 dollars) stressing the second syllable — not 50 dollars or 55 dollars.
+308,10,media_card,exercise,305,Which start date did you hear?,30 May|3 May|13 May,2,,listen_7b52de3883.mp3,"The speaker says the thirteenth of May (13 May), not 30 May or 3 May."
+309,10,multiple_choice,exercise,305,Which spoken numbers do learners often confuse?,"15, 50|11, 21|7, 9",0,,,Teens and tens like 15 and 50 sound alike in fast speech; 11/21 and 7/9 rarely confuse listeners.
+310,10,multiple_choice,exercise,305,"Plural endings: a spoken '-s', you should?",Drop s|Keep s|Add es,1,,,Keep s when the speaker uses a plural; dropping s or adding es loses the mark.
+311,10,media_card,exercise,305,Which exact word did you hear?,ticket|ticked|tickets,2,,listen_84a53872f5.mp3,"The speaker says plural 'tickets', not singular 'ticket' or 'ticked'."
+312,10,select_blank,exercise,305,Write dictated ___ one by one carefully.,letters|phrases|topics,0,,,Record each dictated letter as spelled out.
+313,10,true_false,preview,314,Listening rewards attention to detail.,,true,,,True. Small changes matter.
+314,10,multiple_choice,main,,A tempting wrong detail in Listening is a?,signposting|distractor|word limit,1,,,"A distractor sounds right but is wrong or corrected. Signposting guides structure, and word limit caps length."
+315,10,multiple_choice,exercise,314,"'Next, we turn to...' is an example of?",distractor|word limit|signposting,2,,,It is signposting guiding the listener — not a distractor or word limit.
+316,10,multiple_choice,exercise,314,'Two words only' is an example of a?,word limit|distractor|signpost,0,,,It is a word limit capping answer length — not a distractor or signpost.
+317,10,multiple_choice,exercise,314,Naming places on a plan is called?,signposting|map labelling|distractor,1,,,That is map labelling — not signposting or a distractor.
+318,10,match_pairs,exercise,314,Match each Listening term to its meaning.,Word limit↔maximum answer words|Completion task↔filling gaps in forms or notes|Distractor↔wrong or corrected detail|Signposting↔phrase marking talk direction|Map labelling↔naming places on a plan,,,,Each term goes with its short meaning.
+319,11,true_false,preview,320,Reading gives no extra transfer time.,,true,,,True. The hour includes answering.
+320,11,multiple_choice,main,,Roughly how long per Academic Reading section?,30 minutes|15 minutes|20 minutes,2,,,Spend about 20 minutes a section (not 30 or 15); move on when stuck. No extra transfer time.
+321,11,select_blank,exercise,320,Reading: about ___ minutes per section.,20|45|60,0,,,"Three sections, one hour."
+322,11,multiple_choice,exercise,320,When stuck on one Reading question?,Keep rereading|Move on|Erase work,1,,,Move on and return if time allows. Keep rereading wastes time; erase work loses marks.
+323,11,multiple_choice,exercise,320,When must Reading answers be entered?,After time|On break|Within time,2,,,"Reading gives no extra transfer time, so enter answers within time — not after time or on break."
+324,11,select_blank,exercise,320,"If one question stalls you, ___ on.",move|hold|wait,0,,,Move on so you do not run out of time for easier questions.
+325,11,multiple_choice,exercise,320,How many sections are in Academic Reading?,Four|Three|Five,1,,,"Academic Reading has three sections (passages), not four or five."
+326,11,select_blank,exercise,320,Reading gives zero extra ___ time.,reading|review|transfer,2,,,"Unlike paper Listening, Reading has no extra transfer time."
+327,11,true_false,preview,328,Skimming means reading for gist.,,true,,,"True. Fast, not every word."
+328,11,multiple_choice,main,,What should skimming catch quickly?,Main idea|Exact dates|Tiny terms,0,,,Skimming catches the main idea fast using titles and first sentences. Exact dates and tiny terms need scanning.
+329,11,select_blank,exercise,328,Skimming is ___.,Close reading|Gist reading|Slow study,1,,,Skimming is fast gist reading — not close reading or slow study.
+330,11,select_blank,exercise,328,Skim a passage first to catch the main ___.,date|name|idea,2,,,Skimming gives you the main idea (gist) before hunting details.
+331,11,multiple_choice,exercise,328,"When skimming, what do you check first?",Titles|Citations|Footnotes,0,,,Titles preview the topic quickly; citations and footnotes give small reference details.
+332,11,select_blank,exercise,328,Read first ___ of paragraphs when skimming.,clauses|sentences|footnotes,1,,,First sentences often introduce each paragraph's main point.
+333,11,multiple_choice,exercise,328,You should skim a passage before?,Starting timer|Writing names|Close reading,2,,,Skim before close reading so you map the text first — not before starting the timer or writing names.
+334,11,reading_passage,exercise,328,"Some cities now paint roofs white. White surfaces reflect sunlight, so buildings stay cooler in summer.",Main idea?|Cooling roofs|Painting art|Winter snow,0,,,The passage explains cooling buildings with white roofs — not painting art or winter snow.
+335,11,true_false,preview,336,Scanning hunts a single detail.,,true,,,True. Eyes jump to it.
+336,11,multiple_choice,main,,Scanning is best suited for finding?,Overall tone|Key date|Main theme,1,,,"Scanning hunts one specific detail like a key date, names and numbers; overall tone and main theme need skimming."
+337,11,multiple_choice,exercise,336,Which item is easiest to scan for?,Implied tone|Hidden bias|Proper names,2,,,Capitalised proper names jump off the page. Implied tone and hidden bias require careful reading.
+338,11,multiple_choice,exercise,336,Which question target fits scanning best?,Year opened|Writer tone|Main idea,0,,,Scanning hunts concrete details like the year opened. Writer tone and main idea need broader reading.
+339,11,select_blank,exercise,336,Scanning hunts one ___.,essay|detail|summary,1,,,One detail.
+340,11,multiple_choice,exercise,336,"When scanning for a name, read every word?","Yes, always|Yes, twice|No, skip",2,,,"No, skip straight to the target name; reading every word or reading twice defeats scanning."
+341,11,reading_passage,exercise,336,The museum opened in 1998. Dr Amara Okafor was its first director.,Hunt the detail: who led it?|Dr Okafor|Dr Smith|No one,0,,,The passage names Dr Amara Okafor as first director — not Dr Smith or No one.
+342,11,reading_passage,exercise,336,"The library moved to River Street in 2012. It holds 40,000 books.",Hunt the detail: moved when?|2002|2012|2021,1,,,The text states it moved in 2012 — not 2002 or 2021.
+343,11,true_false,preview,344,A topic sentence states the main point.,,true,,,True. It guides the paragraph.
+344,11,multiple_choice,main,,Where does a topic sentence often sit?,Footnote|Middle|Paragraph start,2,,,"Topic sentence states the paragraph main point, often first (paragraph start, not middle or footnote)."
+345,11,multiple_choice,exercise,344,What does a topic sentence tell you?,Main point|Exact quote|Minor fact,0,,,It states the main point of the paragraph — not an exact quote or minor fact.
+346,11,select_blank,exercise,344,The topic sentence is most often ___.,last|first|cited,1,,,Academic paragraphs typically open with their topic sentence.
+347,11,reading_passage,exercise,344,"Sleep improves memory. In one test, rested people recalled more words than tired people.","Which is the topic sentence?|In one test, people rested.|They recalled more words.|Sleep improves memory.",2,,,Sleep improves memory states the main point; the test sentence and recall detail only support it.
+348,11,reading_passage,exercise,344,Libraries now do much more than lend books. Many run classes and offer internet access.,Main point?|Wider library roles|Book prices|Internet speed,0,,,"The passage highlights wider library roles (classes, internet) — not book prices or internet speed."
+349,11,multiple_choice,exercise,344,Sentences after a topic sentence usually?,Refute it|Support it|Shift topic,1,,,Later sentences support the main point with reasons or examples — they do not refute it or shift topic.
+350,11,multiple_choice,exercise,344,A clear topic sentence helps you?,Guess spelling|Count lines|Find info,2,,,Topic sentences help you find info in the right paragraph — not guess spelling or count lines.
+351,12,true_false,preview,352,'Not Given' means the text is silent.,,true,,,True. No information either way.
+352,12,reading_passage,main,,"Bees help many crops grow. In some regions, bee numbers have fallen. Scientists disagree about the main cause.",Bees help crops grow.|True|False|Not Given,0,,,"True/False/Not Given: True agrees, False contradicts, Not Given has no information."
+353,12,reading_passage,exercise,352,"Solar panels work best in bright light. In cloudy cities, output is lower in winter.",Output is higher in winter in cloudy cities.|True|False|Not Given,1,,,"The text states output is lower in winter, contradicting 'higher', so False (not True or Not Given)."
+354,12,reading_passage,exercise,352,Many public libraries lend e-books as well as paper books. Borrowers need a library card.,E-book loans are free.|True|False|Not Given,2,,,"The text never mentions fees, so it is Not Given (not True or False)."
+355,12,multiple_choice,exercise,352,'Cats sleep.' Claim: 'Cats rest.',True|False|Not Given,0,,,"The claim agrees with the text, so True."
+356,12,multiple_choice,exercise,352,'Shops closed.' Claim: 'Shops opened.',True|False|Not Given,1,,,"The claim contradicts the text, so False."
+357,12,multiple_choice,exercise,352,'Shops closed.' Claim: 'Rent rose.',False|True|Not Given,2,,,"The text says nothing about rent, so Not Given."
+358,12,multiple_choice,exercise,352,"If the text is silent, use outside knowledge?",No|Yes|Only facts,0,,,No — rely only on the text. Saying yes or adding outside facts turns Not Given items wrong.
+359,12,true_false,preview,360,Yes/No/Not Given checks writer's opinions.,,true,,,True. Views and claims.
+360,12,reading_passage,main,,"In my view, cities should charge drivers to enter the centre. It would cut traffic.",The writer supports charging.|No|Yes|Not Given,1,,,"The writer explicitly says cities should charge drivers, so Yes (not No or Not Given)."
+361,12,reading_passage,exercise,360,Some praise open offices. I believe they damage concentration.,The writer likes open offices.|Yes|Not Given|No,2,,,"The writer says open offices damage concentration, contradicting 'likes', so No (not Yes or Not Given)."
+362,12,reading_passage,exercise,360,Some praise open offices. I believe they damage concentration.,The writer believes open offices save money.|Not Given|Yes|No,0,,,"The writer never discusses cost or saving money, so it is Not Given (not Yes or No)."
+363,12,multiple_choice,exercise,360,Yes/No/Not Given tasks test whose views?,Your opinions|Writer opinions|Reader guesses,1,,,They check writer opinions — not your opinions or reader guesses.
+364,12,select_blank,exercise,360,Compare statements with the writer's ___.,claims|spelling|length,0,,,Yes/No/Not Given compares each statement with the writer's claims.
+365,12,multiple_choice,exercise,360,'I love cities.' Writer likes cities?,Yes|No|Not Given,0,,,"The writer says so, so Yes."
+366,12,multiple_choice,exercise,360,'I hate cities.' Writer likes cities?,Yes|No|Not Given,1,,,"The writer says the opposite, so No."
+367,12,true_false,preview,368,'Some' is weaker than 'all'.,,true,,,True. Watch such words.
+368,12,reading_passage,main,,"Many students work part time, while others do not.",All students work part time.|True|Not Given|False,2,,,"Qualifiers limit claims (all/some, always/often, must/may). Text says 'many... not all', so False (not True/NG)."
+369,12,multiple_choice,exercise,368,Does 'some birds fly south' mean all do?,No|Yes|Maybe,0,,,"No — 'some' means a part, not all. Yes and maybe ignore the qualifier limit."
+370,12,select_blank,exercise,368,Only part of a group: ___.,all|some|every,1,,,'Some' means a part. 'All' and 'every' mean the whole group.
+371,12,multiple_choice,exercise,368,Which word matches 'often' best?,rarely|always|frequently,2,,,'Often' means frequently — weaker than always and much stronger than rarely.
+372,12,select_blank,exercise,368,'Usually' is weaker than '___'.,always|rarely|sometimes,0,,,Always or often.
+373,12,select_blank,exercise,368,'May cause' means ___.,certainly|possibly|never,1,,,May shows possibility.
+374,12,select_blank,exercise,368,'___' shows obligation.,May|Might|Must,2,,,Must or may.
+375,12,reading_passage,exercise,368,"Exercise improves sleep for some adults, though not everyone.",Exercise always improves sleep.|False|True|Not Given,0,,,"The text says 'for some adults, though not everyone', contradicting 'always', so False (not True or Not Given)."
+376,13,true_false,preview,377,A heading covers the whole paragraph.,,true,,,True. Not one detail.
+377,13,reading_passage,main,,"Early maps were drawn on clay. Later, paper spread. Today, phones show maps instantly.",Best heading?|Clay quality|How maps changed|Phone prices,1,,,"Matching headings: whole paragraph idea; ignore single details. 'How maps changed', not clay quality or prices."
+378,13,reading_passage,exercise,377,"Coffee is grown in warm regions. It is roasted, then ground and brewed around the world.",Best heading?|Warm weather|Grinding tools|From plant to cup,2,,,"From plant to cup covers growing, roasting, grinding and brewing — not just warm weather or grinding tools."
+379,13,reading_passage,exercise,377,"Some owls hunt at night. Their soft feathers make flight quiet, and their hearing is sharp.",Best heading?|Built for hunting|Soft feathers|Sleeping habits,0,,,"Built for hunting covers night hunting, quiet flight and sharp hearing. Soft feathers is one detail, and sleeping habits is absent."
+380,13,multiple_choice,exercise,377,A correct heading should summarise?,One example|Whole paragraph|Opening clause,1,,,A heading covers the whole paragraph — not just one key example or opening clause.
+381,13,select_blank,exercise,377,"In matching headings, a single detail is ___.",main idea|summary|a trap,2,,,"Single details are traps, not the main idea or summary of the paragraph."
+382,13,select_blank,exercise,377,Matching ___ tests whole-paragraph main ideas.,headings|features|endings,0,,,Matching headings tests each paragraph's overall main idea.
+383,13,multiple_choice,exercise,377,A heading copying one word from the text?,Always right|Possible trap|Always wrong,1,,,It may be a trap matching one detail only — never assume always correct or always wrong without checking the whole paragraph.
+384,13,true_false,preview,385,Matching information answers may be unordered.,,true,,,True. Search widely.
+385,13,reading_passage,main,,A: Tea came from China. B: It reached Europe by sea.,Which mentions transport?|A|Neither|B,2,,,"Matching information finds which paragraph holds a detail, in any order. B names sea transport (not A or Neither)."
+386,13,reading_passage,exercise,385,A: Rain fell for weeks. B: Farmers lost crops.,Which gives an effect?|B|A|Neither,0,,,"Paragraph B gives the lost crops (effect); A gives the rain (cause), so not A or Neither."
+387,13,reading_passage,exercise,385,A: Buses run every ten minutes. B: Ticket prices doubled last year.,Which mentions cost?|A|B|Neither,1,,,"Paragraph B mentions ticket prices doubling (cost); A covers frequency, so not A or Neither."
+388,13,multiple_choice,exercise,385,"In matching information, answers appear in?",Reverse order|Text order|Any order,2,,,Answers may come in any order — not necessarily text order or reverse order.
+389,13,select_blank,exercise,385,Matching ___ locates where one detail appears.,information|headings|endings,0,,,Matching information finds which paragraph contains a specific detail.
+390,13,multiple_choice,exercise,385,"In matching information, search where?",First paragraph|All paragraphs|Last paragraph,1,,,Search all paragraphs because answers are unordered — not just the first or last paragraph.
+391,13,select_blank,exercise,385,Matching information answers come in any ___.,length|format|order,2,,,Do not assume they follow passage order.
+392,13,true_false,preview,393,Matching features pairs names or groups with claims.,,true,,,"True. For example, match each researcher to their theory."
+393,13,reading_passage,main,,Dr Ito argues play builds social skill. Dr Weber stresses sleep.,Who links play to skills?|Dr Ito|Dr Weber|Both,0,,,Matching features pairs people and theories; matching sentence endings completes stems. Dr Ito cites play (not Dr Weber/Both).
+394,13,reading_passage,exercise,393,Dr Patel argues music boosts focus. Dr Chen highlights exercise.,Who highlights exercise?|Dr Patel|Dr Chen|Neither,1,,,"Dr Chen highlights exercise; Dr Patel discusses music and focus, so not Neither."
+395,13,reading_passage,exercise,393,Urban trees lower heat because thick leaves block the sun.,Sentence ending: trees cool streets ___|by absorbing sunlight.|because of their shade.|by releasing heat.,1,,,'because of their shade.' matches the passage. Absorbing sunlight or releasing heat contradicts how leaves lower heat.
+396,13,multiple_choice,exercise,393,Matching features typically pairs?,"People, theories|Titles, paragraphs|Gaps, lists",0,,,Matching features links people and theories — not titles/paragraphs (headings) or gaps/word lists (box tasks).
+397,13,select_blank,exercise,393,Choose the sentence ___ that fits grammar and meaning.,heading|ending|summary,1,,,Sentence endings complete sentence stems accurately.
+398,13,multiple_choice,exercise,393,"In matching features, underline what first?",Long adjectives|Linking phrases|People's names,2,,,People's names are easiest to scan first; long adjectives and linking phrases do not anchor claims.
+399,13,multiple_choice,exercise,393,A correct sentence ending must be?,"Grammatical, true|Merely grammatical|Merely true",0,,,An ending must fit the grammar and match the passage; merely grammatical or merely true is not enough.
+400,14,true_false,preview,401,Summaries paraphrase part of the text.,,true,,,True. Find that part.
+401,14,reading_passage,main,,Solar panels turn sunlight into electricity. Their price has dropped.,Summary: panels became ___.|hotter|cheaper|rarer,1,,,Summary completion uses words from the text or a list; grammar must fit. Dropped price = cheaper (not hotter/rarer).
+402,14,reading_passage,exercise,401,Glass can be recycled many times without losing quality.,Summary: glass keeps its ___.|colours|price|quality,2,,,The passage says 'without losing quality' — not colours or price.
+403,14,multiple_choice,exercise,401,From-text summary answers must be?,Copied exactly|Paraphrased freely|Shortened words,0,,,Copy exact words from the text — paraphrasing freely or shortening them risks losing the mark.
+404,14,multiple_choice,exercise,401,"Without text words, some summaries supply a?",No guide|Word bank|Extra task,1,,,Boxed summary tasks supply a word bank instead of copying directly from the passage.
+405,14,select_blank,exercise,401,Every completion answer's ___ must fit.,length|tone|grammar,2,,,Check part of speech and grammar around the gap.
+406,14,multiple_choice,exercise,401,Grammar fit: 'an ___' needs what?,Vowel sound|Consonant sound|Plural ending,0,,,'An' requires a starting vowel sound — not a consonant sound or a plural ending.
+407,14,select_blank,exercise,401,Locate the ___ the summary paraphrases.,author|part|title,1,,,Find the matching part of the passage first.
+408,14,true_false,preview,409,Short answers use words from the text.,,true,,,True. Do not reword.
+409,14,reading_passage,main,,The bridge was completed in 1932 using steel.,Which material was used?|stone|wood|steel,2,,,The bridge was built using steel — not stone or wood. Text words only. Numbers: figures or words. Diagram labels also use the text.
+410,14,multiple_choice,exercise,409,Short-answer Reading questions use?,Text words|Own synonyms|Full essays,0,,,Use exact text words — not your own synonyms or full essays.
+411,14,multiple_choice,exercise,409,Short answer 'five': acceptable form?,"Roman V|5, five|about 5",1,,,Exact figures or words (5 or five) are accepted — not Roman V or vague 'about 5'.
+412,14,select_blank,exercise,409,Exact numbers can be written as figures or ___.,notes|symbols|words,2,,,Write either digits or spelled-out words.
+413,14,reading_passage,exercise,409,Heart diagram: oxygenated blood leaves the left ventricle via the aorta.,Label for main outgoing artery?|left ventricle|aorta|heart chamber,1,,,"The outgoing artery named is the aorta — left ventricle is the chamber, and heart chamber is generic."
+414,14,multiple_choice,exercise,409,Reading diagram labels are taken from?,Prior study|The passage|The caption,1,,,Diagram labels come from the passage itself — not prior study or the caption alone.
+415,14,select_blank,exercise,409,Diagram ___ name its parts.,essays|headings|labels,2,,,Diagram labels.
+416,14,true_false,preview,417,Remove wrong options first.,,true,,,True. It narrows the choice.
+417,14,reading_passage,main,,The park was built in 1970. It was redesigned to reduce flooding.,Why redesign the park?|Reduce flooding|Built 1970|Add shops,0,,,Remove wrong options; watch 'true but irrelevant' traps. Redesigned to reduce flooding (not 1970 or shops).
+418,14,reading_passage,exercise,417,Ann studies law at a college built in 2010. She moved to Leeds to reduce costs.,Why did Ann move?|Studies law|Reduce costs|New job,1,,,"Reduce costs explains why Ann moved. Studies law is true but irrelevant (a trap), and new job is not in the text."
+419,14,multiple_choice,exercise,417,"In multiple choice, a true but irrelevant option?",Scores full|Scores half|Is wrong,2,,,It is wrong (scores zero) because it does not answer the question.
+420,14,multiple_choice,exercise,417,Good first step in Reading multiple choice?,Cut wrong|Pick longest|Match words,0,,,Cut wrong options first. Picking the longest item or matching exact words falls for common traps.
+421,14,select_blank,exercise,417,A true text fact can still be ___.,paraphrased|irrelevant|implied,1,,,Trap options are often true in the passage but irrelevant to what is asked.
+422,14,multiple_choice,exercise,417,An option repeating familiar text words?,Always right|Always wrong|Needs checking,2,,,It needs checking against the question — never assume always right or always wrong.
+423,14,select_blank,exercise,417,Eliminate options that fail to answer the ___.,question|title|author,0,,,Every right choice must answer the specific question.
+424,14,true_false,preview,425,Nearby words can reveal meaning.,,true,,,True. They are clues.
+425,14,reading_passage,main,,"The soil was arid, so nothing grew without water.",'Arid' means?|Very rich|Very dry|Very cold,1,,,"Context clue, prefix and suffix: un- (not), re- (again), -less (without), -able (can be). No water: very dry."
+426,14,reading_passage,exercise,425,He was frugal: he saved every coin.,'Frugal' means?|Very rich|Very loud|Careful spender,2,,,Saving every coin signals a careful spender — not very rich or very loud.
+427,14,reading_passage,exercise,425,Context clue: the talk was lucid; everyone understood.,'Lucid' most likely means?|Clear|Long|Angry,0,,,"Everyone understood immediately, so lucid means clear — not long or angry."
+428,14,select_blank,exercise,425,Prefix 'un-' means ___.,again|not|before,1,,,Unhappy: not happy.
+429,14,select_blank,exercise,425,Prefix 're-' means ___.,not|under|again,2,,,Rewrite: write again.
+430,14,select_blank,exercise,425,A word ending '-less' means ___ something.,without|full of|before,0,,,Suffix '-less'.
+431,14,multiple_choice,exercise,425,What does the suffix '-able' usually mean?,Without|Can be|Person,1,,,"'-able' means can be (readable = can be read). Without is '-less', and person is '-er'/'-or'."
+432,14,select_blank,exercise,425,Look for a nearby context ___ first.,word|note|clue,2,,,Surrounding words give context clues to meaning.
+433,14,true_false,preview,434,Different tasks need different reading.,,true,,,True. Choose your method.
+434,14,multiple_choice,main,,Which skill finds one exact year fastest?,Scanning|Skimming|Predicting,0,,,"Scanning hunts a single detail like a year. Skimming gets the gist, and predicting guesses before reading."
+435,14,select_blank,exercise,434,Catching overall gist needs ___.,scanning|skimming|guessing,1,,,Skimming gives the main idea fast.
+436,14,multiple_choice,exercise,434,No text evidence either way?,False|True|Not Given,2,,,"Silent text means Not Given, not False or True."
+437,14,multiple_choice,exercise,434,Which task chooses titles for paragraphs?,Matching headings|Summary completion|Matching features,0,,,Matching headings picks the best title for each paragraph — not summary completion or matching features.
+438,14,match_pairs,exercise,434,Match each Reading term to its meaning.,Skimming↔reading fast for gist|Scanning↔hunting one exact detail|Topic sentence↔paragraph main point|True/False/Not Given↔facts vs silent text|Summary completion↔gaps paraphrasing the text,,,,Each term goes with its short meaning.
+439,15,true_false,preview,440,Task 1 needs at least 150 words.,,true,,,True. Aim for about 20 minutes.
+440,15,multiple_choice,main,,What does Academic Writing Task 1 ask?,Give opinion|Report visual|Argue views,1,,,"Task 1: report visuals only (not opinions or views), at least 150 words in about 20 minutes."
+441,15,select_blank,exercise,440,"In Writing Task 1, write at least ___ words.",100|250|150,2,,,Writing Task 1 requires at least 150 words (250 is Task 2).
+442,15,multiple_choice,exercise,440,Minimum word count for Writing Task 1?,150 words|200 words|250 words,0,,,Task 1 needs at least 150 words — not 200 or 250 words (250 is Task 2).
+443,15,select_blank,exercise,440,Spend about ___ minutes on Task 1.,40|20|30,1,,,"Plan about 20 minutes for Task 1, leaving 40 minutes for Task 2."
+444,15,multiple_choice,exercise,440,Keep Task 1 near 20 min because?,Strict cap|Zero weight|T2 ×2,2,,,"Task 2 counts twice (T2 ×2). There is no strict cap stopping you, and Task 1 still counts one third."
+445,15,multiple_choice,exercise,440,Academic Task 1 reports must include?,Visual data|Your opinion|Outside facts,0,,,Include only visual data from the prompt — never your opinion or outside facts.
+446,15,multiple_choice,exercise,440,Which is a typical Task 1 visual?,News clip|Data table|Film chart,1,,,"Task 1 shows a data table, chart, graph, map or step diagram — not a news clip or film."
+447,15,true_false,preview,448,An overview states the main trends.,,true,,,True. Without small figures.
+448,15,multiple_choice,main,,Which sentence makes a good Task 1 overview?,May: 12.|Looks fine.|Sales rose.,2,,,"Overview: main trends, no small figures (Band 6+). 'Sales rose.' fits (not 'May: 12.' or 'Looks fine.')."
+449,15,select_blank,exercise,448,A Task 1 overview highlights ___.,main trends|tiny figures|your opinion,0,,,Overview states main trends without small figures or personal opinion.
+450,15,select_blank,exercise,448,The overview summarises the main ___.,details|trends|causes,1,,,"Focus on main trends or differences, not tiny details or invented causes."
+451,15,multiple_choice,exercise,448,Put small figures in the overview?,"Yes, all|Only totals|No, omit",2,,,Save small figures for detail paragraphs (details only) — do not list all figures or totals in the overview.
+452,15,multiple_choice,exercise,448,Which is the better Task 1 overview?,Coal fell.|Coal: 41.3%.|2003: 7.,0,,,Coal fell overall gives the main trend with no small figure; 41.3% and 2003: 7 belong in detail paragraphs.
+453,15,multiple_choice,exercise,448,A clear overview is expected from?,Band 5|Band 7|Band 4,1,,,Public descriptors require a clear overview from Band 7 (Band 6 attempts one; Band 5 recounts detail without one; Band 4 covers few features).
+454,15,select_blank,exercise,448,Task 1: Band 6 attempts an ___.,opinion|overview|argument,1,,,Band 6 presents a relevant overview. Task 1 needs no opinion or argument.
+455,15,true_false,preview,456,Report the most important features.,,true,diagram-bars.png,,True. Do not list everything.
+456,15,multiple_choice,main,,"In Task 1, which data should you pick?",Key extremes|Every number|Axis styling,0,,,Report key extremes and main changes — not every number or axis styling. Key features: highest and lowest values. Group similar data.
+457,15,multiple_choice,exercise,456,Which counts as a key feature?,Chart title|Peak value|Grid colour,1,,,A peak value is a key feature of the data; chart title and grid colour are formatting elements.
+458,15,multiple_choice,exercise,456,"Values: A=90, B=12, C=11. Which is highest?",Value B|Value C|Value A,2,,,Value A (90) is highest; Value B (12) and Value C (11) are much lower.
+459,15,multiple_choice,exercise,456,"A=90, B=12, C=11: group which?","B, C|A, B|A, C",0,,,"Group B and C (12 and 11 are nearly equal); A (90) differs sharply from both A, B and A, C."
+460,15,select_blank,exercise,456,Group ___ figures in one body paragraph.,random|similar|lowest,1,,,Grouping similar figures helps clear comparison.
+461,15,multiple_choice,exercise,456,Bar chart with 10 bars: report?,All ten|First only|Key groups,2,,,Report key groups and extremes — not all ten bars individually or only the first bar.
+462,15,select_blank,exercise,456,Always note the highest and ___ values.,lowest|middle|random,0,,,Highlighting highest and lowest values captures the overall range.
+463,15,true_false,preview,464,The overview can follow the introduction.,,true,,,True. A clear shape helps.
+464,15,order,main,,"Order a Task 1 answer, first to last.",Introduction paraphrase|Overview|Detail paragraph one|Detail paragraph two,,,,"Introduction paraphrase, overview, then two detail paragraphs."
+465,15,multiple_choice,exercise,464,What should your Task 1 introduction do?,Copy prompt|Paraphrase it|Give view,1,,,"Paraphrase it in your own words. Copying the prompt wastes credit, and giving your view breaks Task 1 rules."
+466,15,multiple_choice,exercise,464,Which verb fits a Task 1 introduction best?,believes|argues|shows,2,,,Charts objectively show (or illustrate) data; believes and argues suit opinion essays.
+467,15,multiple_choice,exercise,464,What normally follows the introduction?,Overview|Conclusion|Opinion,0,,,Placing the overview right after the introduction makes the main trends visible first (no separate conclusion or opinion is needed).
+468,15,select_blank,exercise,464,Follow the overview with two ___ paragraphs.,opinion|detail|summary,1,,,Detail paragraphs support the overview with grouped figures.
+469,15,multiple_choice,exercise,464,Task 1 detail paragraphs mainly give?,Advice|Reasons|Figures,2,,,Detail paragraphs cite figures from the visual — never advice or invented reasons.
+470,15,multiple_choice,exercise,464,Does Task 1 need your personal opinion?,Not needed|Always yes|Worth extra,0,,,Personal opinion is not needed in Task 1 — saying always yes or worth extra confuses Task 1 with Task 2.
+471,16,true_false,preview,472,'Fluctuate' means go up and down.,,true,diagram-line.png,,True. Unsteady.
+472,16,match_pairs,main,,Match each verb to its meaning.,rise↔go up|fall↔go down|fluctuate↔go up and down|level off↔become steady,,,,"Trend language: rise, fall, fluctuate, level off."
+473,16,multiple_choice,exercise,472,Which verb means 'go up'?,fall|rise|hold,1,,,Rise means go up; fall means go down and hold means stay flat.
+474,16,select_blank,exercise,472,Prices ___ from 5 to 9.,fell|levelled off|rose,2,,,Up.
+475,16,multiple_choice,exercise,472,Which verb means 'go down'?,fall|rise|peak,0,,,Fall means go down; rise goes up and peak reaches the top point.
+476,16,select_blank,exercise,472,Sales ___ from 40 to 10.,rose|fell|fluctuated,1,,,Down.
+477,16,multiple_choice,exercise,472,5→9→4→8 shows?,steady rise|flat trend|fluctuation,2,,,Repeated rises and drops show fluctuation — not a steady rise or flat trend.
+478,16,select_blank,exercise,472,Demand can ___ sharply between seasons.,fluctuate|increase|stabilise,0,,,"Season-to-season ups and downs mean 'fluctuate', not a one-way 'increase' or flat 'stabilise'."
+479,16,multiple_choice,exercise,472,2→8→8→8 shows?,sharp drop|levelling off|fluctuation,1,,,Rising then staying flat shows levelling off — not a sharp decline or fluctuation.
+480,16,select_blank,exercise,472,"After rapid growth, sales levelled ___.",up|at|off,2,,,The phrasal verb is 'level off' (become steady).
+481,16,true_false,preview,482,'Sharply' means fast and large.,,true,,,True. A big change.
+482,16,multiple_choice,main,,10 to 90 in one year?,sharp rise|slight rise|flat trend,0,,,"10→90 fast = sharp rise (not slight rise or flat). Sharply=big/fast, slightly=little, steadily=even."
+483,16,multiple_choice,exercise,482,50 to 52 over 5 years?,rose sharply|rose slightly|fell sharply,1,,,Increasing by 2 over five years is rose slightly — not rose sharply or fell sharply.
+484,16,select_blank,exercise,482,Annual output grew ___ from 3 to 60 tonnes.,slightly|steadily|sharply,2,,,A large jump needs 'sharply'.
+485,16,select_blank,exercise,482,It rose ___ from 20 to 21.,slightly|sharply|hugely,0,,,Small change.
+486,16,multiple_choice,exercise,482,10→20→30→40 rises?,sharply|steadily|slightly,1,,,Equal steps of +10 each year show steadily — not sharply (sudden jump) or slightly (tiny).
+487,16,multiple_choice,exercise,482,Noun form of 'rose sharply'?,sharply rise|rising sharp|sharp rise,2,,,"Adjective + noun gives 'sharp rise'; sharply rise uses an adverb, and rising sharp reverses order."
+488,16,select_blank,exercise,482,There was a ___ rise.,sharp|sharply|sharpness,0,,,Adjective before noun.
+489,16,select_blank,exercise,482,'Steadily' describes change occurring ___.,suddenly|evenly|barely,1,,,Steadily means evenly at a constant pace — not suddenly or barely.
+490,16,select_blank,exercise,482,Numbers fell ___ each year.,steady|steadiness|steadily,2,,,Adverb after verb.
+491,16,true_false,preview,492,'Rose to 50' gives the end value.,,true,,,True. 'To' marks the destination.
+492,16,multiple_choice,main,,"From 20 to 30, the figure rose ___ 10.",by|to|at,0,,,"Rose by = change (10), rose to = end value (30), stood at = single point."
+493,16,select_blank,exercise,492,From 15 to 27: rose ___ 12.,to|by|at,1,,,"'Rose by 12' gives the difference (27 − 15 = 12), not 'to' or 'at'."
+494,16,multiple_choice,exercise,492,Sales rose from 40 to 45: they rose ___.,to 5|at 5|by 5,2,,,"'Rose by 5' shows the difference (45 − 40 = 5). 'To 5' means ending at 5, and 'stood at 5' is static."
+495,16,select_blank,exercise,492,It rose ___ 45 from 40.,to|by|at,0,,,To is the end value.
+496,16,select_blank,exercise,492,End value uses ___.,rose by|rose to|stood by,1,,,Rose to.
+497,16,select_blank,exercise,492,In 2000 the figure stood ___ 8%.,by|to|at,2,,,Stood at.
+498,16,multiple_choice,exercise,492,"To report one single year's value, use?",stood at|rose by|fell by,0,,,'Stood at' reports a point value; 'rose by' and 'fell by' report changes.
+499,16,true_false,preview,500,Past dates need past tense.,,true,,,True. 'Sales rose in 2010.'
+500,16,multiple_choice,main,,"For 2040 forecast, use:",has risen|will rise|rose sharply,1,,,Past dates take past tense; future projections take 'will rise' (not 'has risen' or 'rose sharply').
+501,16,select_blank,exercise,500,Past date 1990: output ___.,will fall|falls|fell,2,,,Past dates take past forms.
+502,16,select_blank,exercise,500,A chart covering only 1995 uses ___.,past tense|future tense|present form,0,,,"1995 is finished time, so describe it in the past tense."
+503,16,select_blank,exercise,500,"By 2050, it is expected ___ rise.",of|to|by,1,,,Projection.
+504,16,select_blank,exercise,500,Future: the figure is ___ to double.,projecting|project|projected,2,,,Future projections: projected to double.
+505,16,multiple_choice,exercise,500,What is a future chart projection?,An estimate|Past fact|Fixed law,0,,,Future projections are estimates — not past facts or fixed laws.
+506,16,multiple_choice,exercise,500,Best 2035 forecast verb?,grew fast|will grow|has grown,1,,,"2035 is in the future, so 'will grow' fits. 'Grew fast' is past simple, and 'has grown' links past to present."
+507,17,true_false,preview,508,'Whereas' contrasts two figures.,,true,,,True. It links a difference.
+508,17,multiple_choice,main,,Compare 20 students to 10 students:,half|equal|twice,2,,,"20 is twice 10 — not half (5) or equal (10). Compare with higher than, twice as many, and whereas."
+509,17,select_blank,exercise,508,A is higher ___ B.,than|then|as,0,,,Higher than.
+510,17,multiple_choice,exercise,508,"A=60, B=30. Compare A:",half B|twice B|equals B,1,,,60 is twice 30 — not half of B (15) or equal to B (30).
+511,17,select_blank,exercise,508,Twice ___ many people cycled this year.,than|as|more,1,,,Use the fixed comparative pattern 'twice as many'; 'than' and 'more' do not fit it.
+512,17,select_blank,exercise,508,"Cars rose, ___ bikes fell.",whereas|because|so,0,,,Whereas contrasts.
+513,17,select_blank,exercise,508,The linker 'whereas' signals ___.,result|contrast|timing,1,,,'Whereas' links two contrasting figures or groups.
+514,17,multiple_choice,exercise,508,Which comparative Task 1 phrase is correct?,higher that|than higher|higher than,2,,,Use 'higher than' — 'higher that' and 'than higher' are ungrammatical.
+515,17,true_false,preview,516,'A quarter' means 25 per cent.,,true,diagram-pie.png,,True. One of four parts.
+516,17,multiple_choice,main,,How can you accurately phrase 76%?,large majority|small minority|under half,0,,,"76% = large majority (not small minority or under half). Proportions include quarter, majority, just under."
+517,17,multiple_choice,exercise,516,A figure like 'a quarter' (25%) is a?,percentage point|proportion|raw total,1,,,"A proportion is part of a whole, such as a quarter, not a raw total; percentage points measure gaps."
+518,17,select_blank,exercise,516,25% is ___.,a half|a tenth|a quarter,2,,,A quarter.
+519,17,select_blank,exercise,516,"___ of respondents, at 25%, walk.",A quarter|One third|One half,0,,,25% equals a quarter (one fourth).
+520,17,select_blank,exercise,516,68% is ___.,a minority|the majority|a quarter,1,,,Over half.
+521,17,select_blank,exercise,516,"The ___ chose tea, at 80%.",minority|quarter|majority,2,,,Over half.
+522,17,multiple_choice,exercise,516,How do you describe 49% accurately?,under half|over half|one third,0,,,49% is just under half (50%) — not just over half or exactly a third (33%).
+523,17,select_blank,exercise,516,Just ___ a third: 31%.,over|under|above,1,,,31% is under a third.
+524,17,true_false,preview,525,Use 'number' with countable things.,,true,,,True. The number of cars.
+525,17,multiple_choice,main,,Uncountable 'water' takes?,number of|many of|amount of,2,,,Countable data take 'number of'; uncountable data (water) take 'amount of'. 'Percentage of' fits both.
+526,17,select_blank,exercise,525,The ___ of students rose.,number|amount|much,0,,,Students are countable data.
+527,17,multiple_choice,exercise,525,Which is countable data?,water|cars|money,1,,,"Cars can be counted (one car, two cars); water and money are uncountable."
+528,17,select_blank,exercise,525,The ___ of money grew.,number|many|amount,2,,,Money is uncountable data.
+529,17,multiple_choice,exercise,525,Which is uncountable data?,electricity|apartments|commuters,0,,,Electricity has no plural (uncountable). Apartments and commuters are countable plurals.
+530,17,select_blank,exercise,525,The percentage ___ adults fell.,from|of|to,1,,,Percentage of.
+531,17,multiple_choice,exercise,525,Choose the right Task 1 preposition:,percentage from|percentage at|percentage of,2,,,Use 'percentage of' before the noun — not percentage from or percentage at.
+532,18,true_false,preview,533,Processes often use the passive.,,true,diagram-process.png,,"True. Process steps often use the passive, e.g. 'The leaves are dried.'"
+533,18,order,main,,Order these sequence words.,First|Then|After that|Finally,,,,"A process diagram needs sequence words, passive for stages, and a count of the stages."
+534,18,multiple_choice,exercise,533,Which word signals step order in a process?,Next|Although|Because,0,,,"Next marks sequence order. Although signals contrast, and because signals cause."
+535,18,select_blank,exercise,533,"___, the picked leaves are dried.",Whereas|First|Unless,1,,,First is a sequence word opening the initial process stage.
+536,18,select_blank,exercise,533,Passive form: 'The leaves are ___.',dry|drying|dried,2,,,"Passive voice combines 'be' + past participle: 'are dried'. 'Are drying' is active continuous, and 'are dry' is an adjective."
+537,18,select_blank,exercise,533,Passive stage: the mixture is ___.,heated|heat|heating it,0,,,Past participle.
+538,18,select_blank,exercise,533,A process overview states the ___.,word count|stage count|chart scale,1,,,Count and state the total number of stages (and start/end points) — not word count or chart scale.
+539,18,select_blank,exercise,533,The tea diagram has four ___ in total.,units|years|stages,2,diagram-process.png,,"The process diagram shows four clear stages: Pick leaves, Dry, Roll and Pack."
+540,18,true_false,preview,541,Map tasks show how places changed.,,true,diagram-map.png,,True. Compare two dates.
+541,18,multiple_choice,main,,Farm became houses. It was?,replaced|extended|moved,0,,,"Maps: was replaced by, to the north, was extended. Farm became houses = replaced (not extended/moved)."
+542,18,select_blank,exercise,541,The farm was replaced ___ houses.,with to|by|of,1,,,Was replaced by.
+543,18,multiple_choice,exercise,541,A shop is converted into flats. It was?,widened|preserved|replaced,2,,,Replacing one building with another means replaced — not widened or preserved.
+544,18,select_blank,exercise,541,2020 map: houses lie to the ___.,north|east|south,0,diagram-map.png,,"North is up on the map, and in 2020 the houses sit north of the road."
+545,18,multiple_choice,exercise,541,Valid map direction?,to east|to the east|at east,1,,,Include 'the' before compass directions: 'to the east' (not 'to east' or 'at east').
+546,18,select_blank,exercise,541,The library was ___ with a wing.,replaced by|north|extended,2,,,Was extended.
+547,18,multiple_choice,exercise,541,A car park doubles in size. It?,was extended|was replaced|was removed,0,,,Growing bigger means was extended — not was replaced or was removed.
+548,18,true_false,preview,549,Good Task 1 answers select and compare.,,true,,,True. Not list everything.
+549,18,multiple_choice,main,,Which term names the Task 1 main-trend summary?,proportion|overview|process diagram,1,,,"The overview summarises main trends. A proportion is a share of a whole, and a process diagram shows steps."
+550,18,multiple_choice,exercise,549,'Rose sharply' is an example of?,process language|proportion phrase|trend language,2,,,Trend language describes movement over time — not process steps or proportions.
+551,18,multiple_choice,exercise,549,Phrasing 33% as 'a third' shows a?,proportion|trend word|map label,0,,,A third is a proportion (part of a whole) — not a trend word or map label.
+552,18,multiple_choice,exercise,549,A visual showing how glass is recycled is a?,bar chart|process diagram|change map,1,,,Stages in order form a process diagram — not a bar chart or change map.
+553,19,true_false,preview,554,Task 2 counts twice as much.,,true,,,True. Give it more time.
+554,19,multiple_choice,main,,"Compared to Task 1, Task 2 counts?",Half|Same|Twice,2,,,"Task 2: double weight (not half/same), at least 250 words in about 40 minutes."
+555,19,select_blank,exercise,554,"In Writing Task 2, write at least ___ words.",250|150|400,0,,,Writing Task 2 requires at least 250 words (150 is Task 1).
+556,19,multiple_choice,exercise,554,What is the minimum length for Task 2?,200 words|250 words|350 words,1,,,"Task 2 asks for at least 250 words — writing only 200 words falls short, and 350 is not required."
+557,19,select_blank,exercise,554,Spend about ___ minutes on Task 2.,20|10|40,2,,,About 40 minutes.
+558,19,multiple_choice,exercise,554,"After 40 min Task 2, left?",20 minutes|30 minutes|10 minutes,0,,,"Writing lasts 60 minutes, leaving 20 minutes for Task 1 (not 30 or 10 minutes)."
+559,19,select_blank,exercise,554,Task 2 has ___ weight.,half|double|no,1,,,Double weight.
+560,19,multiple_choice,exercise,554,"If short on time, protect which task first?",Task 1|Chart stats|Task 2,2,,,"Task 2 carries double weight, so protect the Task 2 essay over polishing Task 1 figures or summary."
+561,19,true_false,preview,562,Four criteria score each essay.,,true,,,True. Equal weight each.
+562,19,match_pairs,main,,Match each official Task 2 criterion to its focus.,Task response↔answering the whole question|Coherence and cohesion↔logical flow and linking|Lexical resource↔vocabulary range and accuracy|Grammatical range and accuracy↔sentence variety and errors,,,,"Official Task 2 criteria: Task response, Coherence and cohesion, Lexical resource, and Grammatical range and accuracy."
+563,19,select_blank,exercise,562,Task response mainly checks ___.,question answered|sentence linking|spelling accuracy,0,,,Task response evaluates whether the question is answered fully. Sentence linking is Coherence and cohesion; spelling is Lexical resource.
+564,19,select_blank,exercise,562,Coherence and cohesion checks ___.,verb tenses|logical flow|word choice,1,,,"Coherence and cohesion covers logical flow and linking. Verb tenses are Grammar, and word choice is Lexical resource."
+565,19,select_blank,exercise,562,Lexical resource evaluates your ___.,grammar|content|vocabulary,2,,,"Lexical resource checks vocabulary range and accuracy, not grammar or content coverage."
+566,19,select_blank,exercise,562,Grammatical range and accuracy checks ___.,"tenses, variety|ideas, views|link words",0,,,Grammatical range and accuracy checks tenses and sentence variety — not ideas/views (Task response) or link words (Cohesion).
+567,19,select_blank,exercise,562,Missing one essay question part lowers task ___.,timing|response|cohesion,1,,,Task response drops whenever any part of the prompt goes unanswered.
+568,19,select_blank,exercise,562,Smooth paragraph progression shows good ___.,vocabulary|spelling|coherence,2,,,Coherence and cohesion govern logical flow between ideas.
+569,19,select_blank,exercise,562,Lexical ___ covers collocation and word choice.,resource|cohesion|accuracy,0,,,"Lexical resource assesses vocabulary range, collocation and spelling."
+570,19,multiple_choice,exercise,562,Which criterion checks verb tense errors?,Task response|Grammatical range|Coherence,1,,,Grammatical range and accuracy scores verb tenses — not Task response or Coherence.
+571,19,true_false,preview,572,Going off topic lowers your score.,,true,,,True. Answer the question asked.
+572,19,multiple_choice,main,,Which approach is safe in Task 2?,Bullet points|Memorised essay|Original prose,2,,,"Write original prose; avoid off topic, memorised answers, bullet points and copied wording."
+573,19,multiple_choice,exercise,572,Going off topic in Task 2 means?,Miss prompt|Too short|Simple words,0,,,Off topic means missing the prompt question — not writing too little (under length) or using simple words.
+574,19,select_blank,exercise,572,Always stay directly on ___ in Task 2.,schedule|topic|target,1,,,Answer the exact question asked — stay on topic.
+575,19,multiple_choice,exercise,572,Memorised template essays are generally?,Rewarded highly|Often required|Very risky,2,,,Memorised answers are very risky because examiners spot formulaic language and off-topic shifts.
+576,19,select_blank,exercise,572,Avoid ___ essays.,memorised|original|planned,0,,,Write fresh.
+577,19,multiple_choice,exercise,572,In what format must Task 2 be written?,Bullet points|Full paragraphs|Outline notes,1,,,Write full paragraphs — bullet points and outline notes are not acceptable essay prose.
+578,19,select_blank,exercise,572,"In Task 2, group your ideas into ___.",paragraphs|headings|tables,0,,,"Task 2 is an essay, so develop ideas in full paragraphs, without headings or tables."
+579,19,multiple_choice,exercise,572,Exact prompt wording in your essay should be?,Paraphrased|Copied whole|Left blank,0,,,"Paraphrase the prompt. Copying whole phrases earns no vocabulary credit, and leaving blanks fails the intro."
+580,19,select_blank,exercise,572,___ prompt wording earns no credit.,Fresh|Copied|Clear,1,,,Copied prompt text is excluded from word counts and vocabulary credit.
+581,20,true_false,preview,582,An opinion essay asks your view.,,true,,,True. Such as 'To what extent'.
+582,20,multiple_choice,main,,A 'to what extent' prompt asks for?,Outweigh essay|Two-part essay|Opinion essay,2,,,"'To what extent' = opinion essay (agree/disagree), not outweigh or two-part essay."
+583,20,multiple_choice,exercise,582,An 'agree or disagree' prompt asks for?,Your view|Two causes|Data figures,0,,,State your view clearly — not causes (problem essay) or data figures (Task 1).
+584,20,select_blank,exercise,582,Standard IELTS prompt: 'To what ___ do you agree?',amount|extent|reason,1,,,'To what extent do you agree or disagree?' is the standard IELTS opinion-essay wording.
+585,20,multiple_choice,exercise,582,Can you partly agree in an opinion essay?,"No, never|Task 1|Yes, clearly",2,,,"Yes, clearly state how far you agree — do not stay vague or assume only full agreement is allowed."
+586,20,multiple_choice,exercise,582,Which opener gives a clear opinion answer?,I agree.|Opinions vary.|It's debated.,0,,,'I agree.' states a clear view; 'Opinions vary.' and 'It's debated.' avoid answering.
+587,20,select_blank,exercise,582,Say whether you agree or ___.,describe|disagree|count,1,,,Agree or disagree.
+588,20,multiple_choice,exercise,582,Keep your essay's view ___ throughout.,Shifting|Hidden|Consistent,2,,,Your view must stay consistent from introduction to conclusion — never shifting or hidden.
+589,20,true_false,preview,590,A discussion essay covers two views.,,true,,,True. Often your opinion too.
+590,20,multiple_choice,main,,'Discuss both views' instructs you to?,Cover both|Argue one|Report data,0,,,"Cover both views, one body paragraph each, and give your own if asked. Arguing only one misses the question."
+591,20,select_blank,exercise,590,Discuss ___ views.,no|both|one,1,,,Both views.
+592,20,multiple_choice,exercise,590,Discussion essay: skip one view?,"Yes, faster|If biased|No, both",2,,,No — cover both views (and give your own view if the prompt asks for it). Skipping one lowers Task response.
+593,20,multiple_choice,exercise,590,"When asked 'give your opinion', you must?",State view|Stay neutral|Skip view,0,,,State your view clearly. Staying neutral or skipping it fails to answer the prompt.
+594,20,select_blank,exercise,590,Include your own ___ when asked.,summary|opinion|heading,1,,,Discussion prompts often ask you to state your opinion as well.
+595,20,multiple_choice,exercise,590,Clear body layout for two views?,One line|Skip one|Separate bodies,2,,,Dedicate separate body paragraphs to each view — never squash both in one line or skip one side.
+596,20,multiple_choice,exercise,590,Each view in a discussion essay needs?,Clear support|Copied quotes|Bullet notes,0,,,Explain and support each view — avoid copying quotes or writing bullet notes.
+597,20,true_false,preview,598,Some questions have two parts.,,true,,,True. Answer both.
+598,20,multiple_choice,main,,A causes-and-solutions essay needs?,One part|Both parts|Data view,1,,,Problem essays need causes and solutions (both parts); two-part prompts ask two direct questions.
+599,20,multiple_choice,exercise,598,Problem essays commonly pair causes and ___?,opinions|examples|solutions,2,,,Classic problem prompts ask for causes and solutions.
+600,20,select_blank,exercise,598,"After explaining main causes, propose ___.",solutions|summaries|opinions,0,,,Solutions directly respond to the causes you outlined.
+601,20,multiple_choice,exercise,598,"In causes and solutions, 'cause' answers?",When|Why|Where,1,,,"Causes explain why something happens, not when or where."
+602,20,multiple_choice,exercise,598,A two-part direct question prompt needs?,One guess|Side issues|Two answers,2,,,Provide two direct answers — one combined guess or extra side issues misses Task response.
+603,20,select_blank,exercise,598,Answer each ___ question.,direct|hidden|extra,0,,,Answer each one.
+604,20,multiple_choice,exercise,598,Skipping one direct question mainly hurts?,Word spelling|Task response|Grammatical range,1,,,Task response drops sharply when a prompt part is missed — spelling and Grammatical range are separate criteria.
+605,20,true_false,preview,606,'Outweigh' asks which side is stronger.,,true,,,True. Give a verdict.
+606,20,multiple_choice,main,,An 'outweigh' question requires you to?,Pros only|Stay neutral|Judge sides,2,,,Cover and judge both sides to state which is stronger — listing pros only or staying undecided misses the prompt.
+607,20,multiple_choice,exercise,606,"Here, 'outweigh' means which?",Be stronger|Be heavier|Be equal,0,,,"In essays, outweigh means carry greater importance — not literal physical weight or equality."
+608,20,select_blank,exercise,606,Do the benefits ___ the drawbacks?,outline|outweigh|overview,1,,,Outweigh question.
+609,20,multiple_choice,exercise,606,An advantages/disadvantages prompt covers?,Benefits only|Drawbacks only|Both sides,2,,,"Cover both sides (benefits and drawbacks), not just one."
+610,20,select_blank,exercise,606,"Discuss both ___, then state which leads.",sides|facts|dates,0,,,Discuss both sides fairly before judging which is stronger.
+611,20,multiple_choice,exercise,606,Where should your 'outweigh' verdict appear?,"Conclusion only|Intro, conclusion|Body one",1,,,"State your verdict in the introduction and confirm it in the conclusion, not only there or in body one."
+612,20,multiple_choice,exercise,606,A 'drawback' refers to which side?,A positive|An example|A negative,2,,,A drawback is a negative (disadvantage) — not a positive or an example.
+613,21,true_false,preview,614,Five minutes of planning helps.,,true,,,True. It prevents drifting.
+614,21,order,main,,Order your planning steps.,Underline parts|Choose two ideas|Add examples|Start writing,,,,"Underline parts of the question, pick two main ideas, spend about five minutes."
+615,21,multiple_choice,exercise,614,What is the smart first planning step?,Underline parts|Draft examples|Count sentences,0,,,Underline parts of the question first so you miss nothing. Drafting examples and counting sentences come later.
+616,21,select_blank,exercise,614,Underline each ___ of the essay prompt.,verb|part|noun,1,,,Marking every part of the prompt protects Task response.
+617,21,multiple_choice,exercise,614,4-paragraph essay: how many main ideas?,Five|One|Two,2,,,Two well-developed main ideas suit a 4-paragraph essay better than five rushed points or only one idea.
+618,21,select_blank,exercise,614,Develop two strong main ___ deeply.,ideas|quotes|terms,0,,,Depth on two main ideas beats long shallow lists.
+619,21,select_blank,exercise,614,Plan for about ___ minutes.,thirty|five|twenty,1,,,Five minutes.
+620,21,multiple_choice,exercise,614,A quick plan mainly prevents:,Word typos|Slow typing|Off-topic drift,2,,,Planning keeps you focused and stops off-topic drift; it does not directly fix word typos or slow typing.
+621,21,true_false,preview,622,Your position answers the question.,,true,,,True. Make it clear.
+622,21,multiple_choice,main,,A high-scoring Task 2 position is?,"Clear, steady|Vague view|Shifted view",0,,,"A clear position, the same throughout, stated in the introduction. A vague or shifting view scores lower."
+623,21,multiple_choice,exercise,622,"In Task 2, your 'position' means?",Essay topic|Your answer|First fact,1,,,Your position is your answer/view on the question — not just the essay topic or first fact.
+624,21,select_blank,exercise,622,State a ___ view.,hidden|random|clear,2,,,Clear view.
+625,21,multiple_choice,exercise,622,Should you reverse your view in the conclusion?,No|Yes|Maybe,0,,,No — keep one consistent view throughout. Changing sides creates contradiction.
+626,21,select_blank,exercise,622,Keep the same clear view ___.,at end|throughout|at start,1,,,Consistency throughout the essay is required for Band 7+ Task response.
+627,21,multiple_choice,exercise,622,Which statement shows a clear opinion?,Sugar exists.|Drinks vary.|Tax sugar.,2,,,Tax sugary drinks states a clear stance. The other two merely state facts without a view.
+628,21,multiple_choice,exercise,622,Where should you first state your position?,Introduction|Body two|Conclusion,0,,,State it early in the introduction (not waiting until body two or the conclusion).
+629,21,true_false,preview,630,The introduction can be two sentences.,,true,,,True. Short is fine.
+630,21,multiple_choice,main,,Best thesis statement?,Fees exist.|Fees should fall.|Read on.,1,,,"Paraphrase the prompt, then a thesis statement giving your answer ('Fees should fall.', not fact or 'Read on.')."
+631,21,multiple_choice,exercise,630,What should sentence 1 of your intro do?,Copy prompt|Give ending|Paraphrase prompt,2,,,"Paraphrase the prompt to frame the topic. Copying wastes vocabulary credit, and conclusions belong at the end."
+632,21,select_blank,exercise,630,"First, paraphrase the essay ___.",prompt|ending|example,0,,,Open with a paraphrase of the question prompt.
+633,21,multiple_choice,exercise,630,What does a thesis statement tell the reader?,An example|Your answer|New fact,1,,,Your thesis statement gives your main answer — not an example or a new fact.
+634,21,select_blank,exercise,630,Your essay's main answer: thesis ___.,statement|example|question,0,,,The standard essay term is 'thesis statement' — your one-sentence main answer.
+635,21,multiple_choice,exercise,630,Which is a weak thesis statement?,Both exist.|Cut costs.|Ban cars.,0,,,'Both exist.' avoids taking a stance (weak thesis). 'Cut costs.' and 'Ban cars.' state clear positions.
+636,21,order,exercise,630,"Order planning and intro steps, first to last.",Underline prompt parts|Choose two main ideas|Paraphrase the prompt|Write thesis statement,,,,"Plan first (underline parts, choose ideas), then introduce (paraphrase prompt, write thesis statement)."
+637,22,true_false,preview,638,Each paragraph needs one main idea.,,true,,,True. Then develop it.
+638,22,order,main,,"Order a body paragraph, first to last.",Point|Explanation|Example,,,,"Point, explanation, example."
+639,22,multiple_choice,exercise,638,A strong body paragraph opens with a?,Broad quote|Main point|Final summary,1,,,"Open with your main point (topic sentence), not a broad quote or final summary."
+640,22,multiple_choice,exercise,638,'Regular exercise improves health.' This is the?,Example|Summary|Point,2,,,"It states the main point, not a specific example or summary."
+641,22,multiple_choice,exercise,638,'It lowers stress and heart risk.' This is the?,Explanation|Example|Point,0,,,It explains why exercise helps — not a concrete example or the opening point.
+642,22,multiple_choice,exercise,638,"'For instance, daily brisk walks.' This is an?",Explanation|Example|Opening,1,,,For instance marks a concrete example — not the explanation or opening.
+643,22,select_blank,exercise,638,Add a concrete ___ to support your idea.,opinion|summary|example,2,,,Examples show your point in action.
+644,22,select_blank,exercise,638,"Right after stating a point, add an ___.",explanation|introduction|ending,0,,,Explain why or how before giving an example.
+645,22,true_false,preview,646,'May' softens a claim.,,true,,,True. It avoids certainty.
+646,22,multiple_choice,main,,Which claim uses appropriate hedging?,Always harms.|May affect.|All harm.,1,,,"'May affect.' hedges carefully. 'Always harms.' and 'All harm.' overgeneralise beyond evidence. Hedging softens claims: may, tend to, in many cases."
+647,22,select_blank,exercise,646,High sugar intake ___ lead to health issues.,always will|certainly must|may,2,,,'May' softens a general claim safely without overstating certainty.
+648,22,multiple_choice,exercise,646,Which sentence is properly hedged?,May help.|Fixes all.|Never fails.,0,,,'It may help' softens the claim. 'Fixes all' and 'never fails' are absolutes.
+649,22,select_blank,exercise,646,Hedged claim: Younger children ___ to copy adults.,need|tend|have,1,,,"'Tend to' softens the claim to a typical pattern, whereas 'need to' and 'have to' claim obligation."
+650,22,multiple_choice,exercise,646,What does 'tend to' mean?,Never occur|Always occur|Usually occur,2,,,'Tend to' means usually occur — softer than always occur and opposite to never occur.
+651,22,select_blank,exercise,646,"In many ___, public transport cuts jams.",cases|rules|ideas,0,,,'In many cases' is a standard hedging phrase.
+652,22,multiple_choice,exercise,646,Which statement is an overgeneralisation?,Some dislike.|All hate.|Many prefer.,1,,,'All hate.' is an overgeneralisation; 'Some dislike.' and 'Many prefer.' hedge sensibly.
+653,22,true_false,preview,654,A conclusion restates your view.,,true,,,True. Briefly.
+654,22,multiple_choice,main,,What should a Task 2 conclusion do?,Add points|Copy intro|Restate view,2,,,Restate your position in new words — do not add new points or copy the intro verbatim. Restate position and add no new ideas.
+655,22,select_blank,exercise,654,"In the conclusion, restate your ___.",position|prompt|example,0,,,Restate your overall answer (position) concisely.
+656,22,multiple_choice,exercise,654,Should a conclusion add a brand-new argument?,"Yes, always|No, never|Only briefly",1,,,"No, never introduce new arguments in the conclusion — new points cannot be developed there."
+657,22,select_blank,exercise,654,Add zero new ___ in the conclusion.,words|links|ideas,2,,,Keep the conclusion focused on summarising existing ideas.
+658,22,multiple_choice,exercise,654,Which phrase naturally opens the final paragraph?,"In conclusion,|Firstly,|For example,",0,,,"'In conclusion,' signals the final paragraph. Firstly opens body one, and For example introduces evidence."
+659,22,multiple_choice,exercise,654,How long should the restatement be?,Very long|Brief|One word,1,,,"Keep it brief (1-2 clear sentences), not very long or one word."
+660,22,multiple_choice,exercise,654,Should you reword your position in the ending?,"No, copy|Skip it|Yes, reword",2,,,"Yes, paraphrase it using fresh wording — do not copy it word-for-word or skip it."
+661,23,true_false,preview,662,'However' shows contrast.,,true,,,True. It turns the idea.
+662,23,match_pairs,main,,Match each word to its job.,however↔contrast|therefore↔result|moreover↔addition,,,,"A cohesive device links ideas: however, therefore, moreover."
+663,23,multiple_choice,exercise,662,What relationship does 'however' show?,Contrast|Result|Addition,0,,,'However' signals contrast — not result ('therefore') or addition ('moreover').
+664,23,select_blank,exercise,662,"It is cheap; ___, it is slow.",therefore|however|moreover,1,,,Contrast.
+665,23,multiple_choice,exercise,662,What relationship does 'therefore' show?,Contrast|Addition|Result,2,,,'Therefore' signals a result — not contrast ('however') or addition ('moreover').
+666,23,select_blank,exercise,662,"Costs rose; ___, sales fell.",therefore|moreover|nevertheless,0,,,Result.
+667,23,multiple_choice,exercise,662,What does 'moreover' introduce?,An opposite|Extra support|A concession,1,,,'Moreover' adds extra support — not an opposite or concession.
+668,23,select_blank,exercise,662,"It is cheap; ___, it is safe.",however|therefore|moreover,2,,,Addition.
+669,23,true_false,preview,670,'This trend' can point back.,,true,,,True. It refers to earlier words.
+670,23,multiple_choice,main,,'The number of cars doubled. ___ caused jams.',This trend|Moreover|Because,0,,,"'This trend' references the doubling back clearly. Moreover adds an idea, and Because cannot stand as subject. Referencing points back: this trend, such measures, they."
+671,23,select_blank,exercise,670,Sales rose sharply. This ___ continued.,cause|trend|level,1,,,'This trend' refers cleanly back to 'sales rose sharply'.
+672,23,multiple_choice,exercise,670,'Taxes rose.' Such measures?,Cars|Taxes|Buses,1,,,'Such measures' points back to the action just named: the taxes.
+673,23,select_blank,exercise,670,Cities taxed fuel and parking. Such ___ cut traffic.,measures|reasons|effects,0,,,'Such measures' refers back to the policies just named (taxes).
+674,23,multiple_choice,exercise,670,'Students came. ___ were tired.',It|They|This,1,,,They refers to students.
+675,23,select_blank,exercise,670,Workers agreed because ___ benefit.,it|this|they,2,,,They.
+676,23,multiple_choice,exercise,670,"Referencing ('this', 'they') mainly reduces?",Repetition|Accuracy|Clarity,0,,,Good referencing cuts repetition while keeping accuracy and clarity high.
+677,23,true_false,preview,678,Too many linkers sound mechanical.,,true,,,True. Use them when needed.
+678,23,select_blank,main,,"Mid-sentence linker: 'Costs, ___, fell.'",however|and|but,0,,,Linking adverbs like 'however' can sit mid-sentence between commas; 'and' and 'but' cannot. Avoid mechanical linking. Vary the position of linkers.
+679,23,multiple_choice,exercise,678,What is 'mechanical linking'?,Zero connectors|Varied placement|Forced overuse,2,,,Mechanical linking is forced overuse of linkers at the start of every sentence — not zero connectors or varied placement.
+680,23,select_blank,exercise,678,Avoid ___ linking.,mechanical|logical|clear,0,,,Mechanical linking sounds forced.
+681,23,multiple_choice,exercise,678,What does 'varying linker position' mean?,Delete links|Mid-sentence|Longer words,1,,,Place linkers mid-sentence sometimes instead of always sentence-initial. Do not delete all links.
+682,23,select_blank,exercise,678,Linkers like 'however' can sit mid-___.,word|clause|sentence,2,,,Putting 'however' mid-sentence avoids repetitive openings.
+683,23,multiple_choice,exercise,678,Starting every sentence with 'Moreover' is?,Mechanical|Academic|Required,0,,,It sounds mechanical and repetitive — not naturally academic or required.
+684,23,multiple_choice,exercise,678,How can you make linking feel natural?,Always first.|Vary placement.|Double up.,1,,,Vary placement inside sentences; starting every line or doubling linkers sounds robotic.
+685,23,true_false,preview,686,Strong essays answer clearly and flow.,,true,,,"True. Plan, support, link."
+686,23,multiple_choice,main,,Which sentence states your main essay answer?,cohesive device|hedging phrase|thesis statement,2,,,A thesis statement gives your main answer — not a cohesive device or hedging phrase.
+687,23,multiple_choice,exercise,686,Using 'may' to soften a claim is?,hedging|position|cohesion,0,,,Hedging softens claims so they are not overstated.
+688,23,multiple_choice,exercise,686,'Therefore' is an example of a?,thesis statement|cohesive device|hedging phrase,1,,,It is a cohesive device linking cause to result.
+689,23,multiple_choice,exercise,686,Addressing every part of the prompt scores under?,hedging|linking|task response,2,,,Task response checks that you answer the whole question.
+690,23,match_pairs,exercise,686,Match each Writing term to its meaning.,Overview↔summary of main trends|Position↔your clear answer to the prompt|Thesis statement↔sentence giving your main answer|Hedging↔softening a strong claim|Lexical resource↔vocabulary range and accuracy,,,,Each term goes with its short meaning.
+691,24,true_false,preview,692,Speaking has three parts lasting 11-14 minutes.,,true,,,"True. One-on-one recorded interview: Part 1 (4-5 min), Part 2 (3-4 min), Part 3 (4-5 min)."
+692,24,order,main,,"Order the Speaking parts, first to last.",Interview|Long turn|Discussion,,,,"Interview, long turn, discussion."
+693,24,multiple_choice,exercise,692,Part 1 is the?,Interview|Long turn|Discussion,0,,,Short questions on familiar topics.
+694,24,multiple_choice,exercise,692,Everyday questions about home and study come in?,Part 3|Part 1|Part 2,1,,,Part 1 interview covers familiar topics — not Part 2 long turn or Part 3 discussion.
+695,24,multiple_choice,exercise,692,Speaking Part 2 is known as the?,Interview|Discussion|Long turn,2,,,Part 2 is the Long turn where you speak for 1-2 minutes on a topic card.
+696,24,select_blank,exercise,692,"Long ___, speak alone 1-2 minutes.",turn|chat|talk,0,,,The official name for Speaking Part 2 is the long turn.
+697,24,multiple_choice,exercise,692,Speaking Part 3 is the?,Interview|Discussion|Long turn,1,,,Speaking Part 3 is a two-way abstract discussion linked to Part 2.
+698,24,select_blank,exercise,692,Speaking Part 3 is a two-way ___.,interview|monologue|discussion,2,,,It is an interactive two-way discussion with the examiner.
+699,24,true_false,preview,700,One-word replies show little language.,,true,,,True. Add a reason.
+700,24,multiple_choice,main,,Part 1: 'Like tea?',"Yes, calming.|Yes.|Tea.",0,,,"'Yes, calming.' answers and adds a brief reason. 'Yes.' and 'Tea.' stop too soon."
+701,24,multiple_choice,exercise,700,"After a direct Part 1 answer, add?",Long story|Brief reason|Topic shift,1,,,"Add a brief reason — long stories fit Part 2 better, and topic shifts avoid the question."
+702,24,select_blank,exercise,700,"Answer clearly, then add a brief ___.",pause|guess|reason,2,,,A brief reason shows fluency and vocabulary without rambling.
+703,24,multiple_choice,exercise,700,Which Part 1 reply is only one word?,Sometimes.|After work.|Very calm.,0,,,'Sometimes.' is a bare one-word reply with no extension; the others add detail or a reason.
+704,24,select_blank,exercise,700,Avoid one-___ replies.,page|word|hour,1,,,One-word replies.
+705,24,multiple_choice,exercise,700,Ideal length for a Part 1 answer?,One word|One minute|Few sentences,2,,,Aim for 2-3 sentences (answer + reason) — not one short word or one full minute.
+706,24,multiple_choice,exercise,700,Best Part 1 reply to 'Where are you from?',I'm Canadian.|Canada.|Home.,0,,,'I'm Canadian.' is a natural full reply; 'Canada.' and 'Home.' are clipped fragments.
+707,24,true_false,preview,708,Speaking has four equal criteria.,,true,,,True. Including pronunciation.
+708,24,match_pairs,main,,Match each official Speaking criterion to its focus.,"Fluency and coherence↔smooth, logical speech|Lexical resource↔vocabulary range and precision|Grammatical range and accuracy↔sentence variety and errors|Pronunciation↔stress, rhythm and clarity",,,,"Official Speaking criteria: Fluency and coherence, Lexical resource, Grammatical range and accuracy, and Pronunciation."
+709,24,multiple_choice,exercise,708,What does Fluency and coherence mainly check?,Word accuracy|Smooth flow|Sound stress,1,,,It checks smooth flow and logical connection — not word accuracy (Lexical resource) or sound stress (Pronunciation).
+710,24,select_blank,exercise,708,Long frequent pauses mainly hurt ___.,grammar|pronunciation|fluency,2,,,"Long hesitation interrupts smooth speech, hurting Fluency and coherence."
+711,24,multiple_choice,exercise,708,"In Speaking, Lexical resource measures?",Vocabulary|Volume|Pace,0,,,Lexical resource evaluates vocabulary range and precision — not volume or pace.
+712,24,select_blank,exercise,708,Using precise idiomatic words boosts ___.,fluency|lexis|grammar,1,,,Precise words improve Lexical resource (lexis).
+713,24,multiple_choice,exercise,708,Repeated verb-tense errors lower?,Lexical resource|Pronunciation|Grammatical range,2,,,Tenses fall under Grammatical range and accuracy — not Lexical resource or Pronunciation.
+714,24,select_blank,exercise,708,Mixing past and present tenses hurts your ___.,grammar|fluency|accent,0,,,Tense consistency is part of Grammatical range and accuracy.
+715,24,multiple_choice,exercise,708,"Stress, rhythm and clear sounds are scored under?",Fluency|Pronunciation|Lexical resource,1,,,"Pronunciation covers individual sounds, stress, rhythm and voice pitch — not Fluency or Lexical resource."
+716,24,select_blank,exercise,708,Being understood effortlessly depends on ___.,speed|accent|pronunciation,2,,,Clear pronunciation matters far more than speed or a native accent.
+717,25,true_false,preview,718,You get one minute to prepare.,,true,,,True. Then talk up to two.
+718,25,multiple_choice,main,,"During your 1-minute Part 2 prep, write?",Keyword notes|Full sentences|Opening script,0,,,Cue card gives the topic. Write keyword notes (not full sentences or script) and cover the prompts.
+719,25,multiple_choice,exercise,718,What is printed on a Part 2 cue card?,"Examiner rubric|Topic, prompts|Sample answers",1,,,The cue card gives your topic & prompts — not the examiner rubric or sample answers.
+720,25,select_blank,exercise,718,Jot brief ___ notes during the minute.,full|scripted|keyword,2,,,Keyword notes keep you talking naturally without reading.
+721,25,multiple_choice,exercise,718,Why avoid writing full sentences in Part 2 prep?,Too slow|Not allowed|Too formal,0,,,"One minute is simply too slow for full sentences (paper and pencil are provided, and formality is not the issue)."
+722,25,select_blank,exercise,718,Cover all ___ on the card.,numbers|prompts|margins,1,,,Bullet prompts guide your 1-2 minute talk.
+723,25,multiple_choice,exercise,718,"If a cue card asks 'who' and 'why', cover?",Only who|Only why|Both points,2,,,Address both points thoroughly rather than skipping one.
+724,25,multiple_choice,exercise,718,Part 2 note?,"beach, calm|I went.|We stayed.",0,,,"'beach, calm' is concise keyword note-taking; full sentences ('I went.', 'We stayed.') waste prep time."
+725,25,true_false,preview,726,A short story keeps you talking.,,true,,,True. Stories flow.
+726,25,multiple_choice,main,,Finished Part 2 at 60 sec? Add:,Long pause|Your feelings|Fast recap,1,,,"Extend past 60s with feelings (not long pause or fast recap), past/present, or a short story."
+727,25,multiple_choice,exercise,726,Which phrase compares past and present?,"First, next|Also, plus|Then... now...",2,,,'Then... now...' directly contrasts past and present. First/next orders steps; also/plus adds points.
+728,25,select_blank,exercise,726,Extend your talk by comparing past and ___.,present|future only|dates,0,,,Past and present comparison adds natural tense variety.
+729,25,multiple_choice,exercise,726,Which detail adds feelings to a Part 2 story?,Three hours|Felt proud|City centre,1,,,'Felt proud' expresses emotion; three hours is duration and city centre is location.
+730,25,select_blank,exercise,726,Share your personal ___ about the event.,dates|rules|feelings,2,,,Personal feelings deepen Part 2 answers naturally.
+731,25,multiple_choice,exercise,726,Adding a short story helps show?,"Tenses, detail|Scripted idioms|Fast pace",0,,,Stories bring out tenses & detail naturally — not memorised idioms or rushed speed.
+732,25,select_blank,exercise,726,Include a brief ___ from real experience.,quote|story|rule,1,,,A brief personal story helps fill the 1-2 minute turn smoothly.
+733,25,true_false,preview,734,You can describe a missing word.,,true,,,True. Keep talking.
+734,25,multiple_choice,main,,Forgot the word 'kettle'? Best response:,Stop talking.|Sorry twice.|Boils water.,2,,,'It boils water' uses circumlocution to keep talking. Stopping or apologising twice breaks fluency. Circumlocution: describe it and keep going.
+735,25,multiple_choice,exercise,734,What does circumlocution mean in Speaking?,Describing word|Repeating phrase|Shifting topic,0,,,Circumlocution means describing a word you forget — not repeating a phrase or changing the topic.
+736,25,select_blank,exercise,734,Stuck on a word? ___ it simply.,repeat|describe|skip,1,,,Describe its job or look so you keep speaking fluently.
+737,25,multiple_choice,exercise,734,Best circumlocution for 'umbrella'?,Sits indoors.|Grey item.|Rain protector.,2,,,'Rain protector' describes its function clearly; the other two give no useful meaning.
+738,25,select_blank,exercise,734,Keep ___ after a gap.,going|quiet|waiting,0,,,Describe the word and keep talking.
+739,25,multiple_choice,exercise,734,A long silence while hunting a word mainly hurts?,Grammar|Fluency|Lexis,1,,,Silence disrupts Fluency and coherence directly — not grammar or vocabulary score.
+740,25,multiple_choice,exercise,734,Which phrase naturally starts a description?,Skip that.|Forgot it.|It's for...,2,,,'It's for...' launches circumlocution smoothly instead of giving up.
+741,26,true_false,preview,742,Part 3 answers need development.,,true,,,True. Explain and support.
+742,26,order,main,,"Order an extended answer, first to last.",Opinion|Reason|Example|Contrast,,,,"Opinion, reason, example, contrast."
+743,26,multiple_choice,exercise,742,'I think cities need parks.' This is?,Opinion|Contrast|Example,0,,,Your opinion.
+744,26,multiple_choice,exercise,742,'Because residents need green space.' This is the?,Opinion|Reason|Example,1,,,It explains why (a reason) — not the opinion itself or a specific example.
+745,26,multiple_choice,exercise,742,'Take my local park.' This is?,Contrast|Reason|Example,2,,,An example.
+746,26,multiple_choice,exercise,742,'But in villages...' This is?,Contrast|Example|Opinion,0,,,A contrast.
+747,26,select_blank,exercise,742,Support Part 3 opinions with a clear ___.,pause|example|topic,1,,,Concrete examples make abstract Part 3 points convincing.
+748,26,select_blank,exercise,742,Add a ___ using 'On the other hand'.,reason|summary|contrast,2,,,'On the other hand' introduces a contrasting view.
+749,26,multiple_choice,exercise,742,Which phrase states an opinion?,I think.|For instance.|On balance.,0,,,"'I think.' states an opinion. 'For instance.' gives an example, and 'On balance.' signals a conclusion."
+750,26,multiple_choice,exercise,742,Which phrase introduces an example?,"However,|For instance,|Because",1,,,"'For instance,' introduces an example. However contrasts, and Because states a reason."
+751,26,true_false,preview,752,'Might' shows uncertainty.,,true,,,True. Good for guesses.
+752,26,multiple_choice,main,,Which sentence speculates about the future?,It rose.|It rises.|Might rise.,2,,,"'It might rise' expresses uncertainty/speculation. 'Rose' is past, and 'rises daily' is routine fact. Speculate with might, is likely to, or I suppose."
+753,26,select_blank,exercise,752,"By 2040, electric cars ___ become quieter.",might|were|have,0,,,"'By 2040' points to the future, so 'might' speculates correctly; 'were' and 'have' describe past or completed states."
+754,26,multiple_choice,exercise,752,"In speculation, 'might' means?",Definitely|Possibly|Rarely,1,,,'Might' signals possibility — weaker than definitely and not the same as rarely.
+755,26,select_blank,exercise,752,Work is likely ___ change.,of|by|to,2,,,Is likely to.
+756,26,multiple_choice,exercise,752,What does 'is likely to' express?,High chance|No chance|Past habit,0,,,'Is likely to' means high chance (probable) — not no chance or past habit.
+757,26,select_blank,exercise,752,I ___ remote work will stay popular.,supposing|suppose|am suppose,1,,,Use base verb 'suppose' with 'I' — 'supposing' and 'am suppose' are ungrammatical.
+758,26,multiple_choice,exercise,752,'I suppose' makes a claim sound?,Absolute|Unlikely|Tentative,2,,,'I suppose' signals a tentative guess — not an absolute claim or unlikely fact.
+759,26,true_false,preview,760,A short filler buys thinking time.,,true,,,"True. 'Well, let me think.'"
+760,26,multiple_choice,main,,"If a Part 3 question sounds unclear, say?",Repeat please?|No answer.|Skip next.,0,,,"Use natural fillers ('Well, let me think') or ask 'Repeat please?' (not no answer or skip)."
+761,26,multiple_choice,exercise,760,Which is a spoken discourse marker?,"Since|Well,|Table",1,,,"'Well,' organises speech and buys natural thinking time; 'Since' links clauses, and 'Table' is a noun."
+762,26,select_blank,exercise,760,"___, that's an interesting question.",Because|Although|Well,2,,,'Well' works naturally as a spoken opening discourse marker.
+763,26,select_blank,exercise,760,"Natural filler: '___, let me think.'",Well|Because|Although,0,,,'Well' buys thinking time. 'Because' and 'Although' start a clause instead.
+764,26,select_blank,exercise,760,Use ___ fillers instead of silent gaps.,scripted|natural|repeated,1,,,Natural fillers keep speech flowing without sounding rehearsed.
+765,26,multiple_choice,exercise,760,Missed question? Say:,"Guess it.|Skip it.|Repeat, please?",2,,,Politely asking for a repeat is allowed; 'Guess it' or 'Skip it' risks an off-topic answer.
+766,26,select_blank,exercise,760,"In Speaking Part 1, ask the examiner to ___.",repeat|regrade|explain,0,,,"In Part 1 you may ask to repeat a question (Part 3 also allows rephrasing/explaining), never to regrade."
+767,27,true_false,preview,768,PHOtograph stresses the first syllable.,,true,,,True. PHO-to-graph.
+768,27,multiple_choice,main,,What does 'word stress' mean?,Speaking louder|Strong syllable|Speaking faster,1,,,"Word stress = one strong syllable; meaning can change (REcord vs reCORD), not louder/faster."
+769,27,multiple_choice,exercise,768,A stressed syllable sounds?,Silent|Weaker|Stronger,2,,,"The stressed syllable is louder, longer and stronger than unstressed ones."
+770,27,media_card,exercise,768,"In this clip, which syllable of 'record' is stressed?",First (RE-cord)|Second (re-CORD)|Both equally,0,,listen_096a4732f9.mp3,"The speaker stresses the first syllable ('RE-cord', noun) — not the second syllable (verb 're-CORD') or both equally."
+771,27,select_blank,exercise,768,Word stress makes one ___ stronger.,sentence|syllable|letter,1,,,Word stress highlights one syllable inside a word.
+772,27,multiple_choice,exercise,768,"With first-syllable stress, 'REcord' is a?",Verb|Adverb|Noun,2,,,REcord (first syllable stressed) is a noun — not a verb (reCORD) or adverb.
+773,27,multiple_choice,exercise,768,"With second-syllable stress, 'reCORD' is a?",Verb|Noun|Adjective,0,,,reCORD (second syllable stressed) is a verb — not a noun (REcord) or adjective.
+774,27,select_blank,exercise,768,Changing word stress can change the ___.,spelling|meaning|alphabet,1,,,"Stress shifts can change word class and meaning (e.g. REcord vs reCORD), not spelling or the alphabet."
+775,27,true_false,preview,776,Voice can rise and fall.,,true,,,True. That is intonation.
+776,27,multiple_choice,main,,Intonation mainly communicates your?,Spelling|Word form|Attitude,2,,,Intonation shows attitude. Yes/no questions often rise in pitch. Practise by shadowing audio: copy a speaker aloud.
+777,27,multiple_choice,exercise,776,What is intonation?,Pitch moves|Word speed|Loud volume,0,,,Intonation is pitch rising and falling — not fast word speed or loud speech volume.
+778,27,select_blank,exercise,776,Intonation moves your voice up and ___.,fast|down|loud,1,,,Natural pitch rises and falls smoothly.
+779,27,multiple_choice,exercise,776,A completely flat voice can sound?,Interested|Surprised|Uninterested,2,,,"Flat pitch sounds bored or uninterested, not interested or surprised."
+780,27,select_blank,exercise,776,Intonation signals your ___ to the listener.,attitude|grammar|spelling,0,,,"Listeners hear enthusiasm, certainty or doubt in your pitch."
+781,27,multiple_choice,exercise,776,Yes/no questions: voice pitch often?,Falling pitch|Rising pitch|Flat pitch,1,,,"Many yes/no questions end with rising pitch — Wh-questions often use falling pitch, and flat pitch sounds unnatural."
+782,27,multiple_choice,exercise,776,Best way to practise natural intonation and rhythm?,Reading quietly|Memorising rules|Shadowing audio,2,,,Shadowing audio (copying speakers aloud) trains intonation and rhythm; reading quietly and memorising rules do not train your voice.
+783,27,true_false,preview,784,Any accent is fine if clear.,,true,,,True. Clarity matters.
+784,27,multiple_choice,main,,"In IELTS Speaking Pronunciation, what matters most?",Clarity|Accent|Speed,0,,,Clarity (being easy to understand) matters most — not having a specific accent or fast speed.
+785,27,multiple_choice,exercise,784,Band 8 accent?,British only|American only|Any clear,2,,,Any clear accent can earn Band 8 — neither British nor US accents are required.
+786,27,select_blank,exercise,784,___ accent is acceptable.,No|One|Any,2,,,Any accent.
+787,27,multiple_choice,exercise,784,Your Speaking pronunciation goal is to be:,Clearly understood|Very fast|Native accent,0,,,Being clearly understood is what examiners reward — not speaking very fast or sounding native-like.
+788,27,select_blank,exercise,784,Aim to be easy to ___ throughout the test.,memorise|understand|interrupt,1,,,Effortless intelligibility drives higher Pronunciation bands.
+789,27,multiple_choice,exercise,784,Speaking far too quickly usually?,Raises fluency|Shows confidence|Lowers clarity,2,,,Rushing blurs sounds and lowers clarity rather than boosting fluency or confidence.
+790,27,multiple_choice,exercise,784,Good self-check habit for clarity?,Record yourself|Read silently|Talk faster,0,,,Record yourself to catch unclear stress or mumbling; reading silently or talking faster won't show clarity issues.
+791,27,true_false,preview,792,"Speaking rewards natural, developed answers.",,true,,,True. Not scripts.
+792,27,multiple_choice,main,,What is the Part 2 topic card called?,Prompt sheet|Cue card|Score sheet,1,,,It is called a cue card — not a prompt sheet or score sheet.
+793,27,multiple_choice,exercise,792,Talking around a forgotten word is?,Intonation|Word stress|Circumlocution,2,,,Describing a missing word is circumlocution — not intonation or word stress.
+794,27,multiple_choice,exercise,792,"'Actually,' used to shift a point is a?",Discourse marker|Word stress|Cue card,0,,,It is a discourse marker organising speech — not word stress or a cue card.
+795,27,multiple_choice,exercise,792,Speaking smoothly without long stops shows?,Stress|Fluency|Intonation,1,,,Smooth pacing is fluency — not word stress or intonation.
+796,27,match_pairs,exercise,792,Match each Speaking and cohesion term to its meaning.,Cohesive device↔linking word or phrase|Referencing↔pointing back to earlier nouns|Cue card↔Part 2 topic prompt card|Circumlocution↔describing a missing word|Discourse marker↔spoken organising phrase,,,,Each term goes with its short meaning.
+797,28,true_false,preview,798,Timed tests build pacing.,,true,,,True. Practise like the real day.
+798,28,multiple_choice,main,,Where should you record recurring mistakes?,Mental note|Random scrap|Error log,2,,,"Keep an error log (not mental note or scrap), take timed full tests, study little and often."
+799,28,multiple_choice,exercise,798,Timed full practice tests mainly train?,Pacing|Handwriting|Accent,0,,,Timed full tests build pacing under exam pressure — not handwriting or accent.
+800,28,select_blank,exercise,798,Take ___ full tests.,open-book|timed|group,1,,,Timed full tests.
+801,28,multiple_choice,exercise,798,What is an error log?,Study schedule|Score target|Mistake list,2,,,An error log is a personal mistake list you review regularly — not a study schedule or score target.
+802,28,select_blank,exercise,798,Review your error ___ every week.,log|key|plan,0,,,Reviewing your error log weekly prevents repeating the same slips.
+803,28,multiple_choice,exercise,798,Which study schedule builds memory best?,"Long cram|Little, often|Final week",1,,,Little and often (spaced practice) outperforms one long cram or final-week-only study.
+804,28,select_blank,exercise,798,Study little and ___ over several weeks.,late|hard|often,2,,,Consistent short sessions beat irregular marathons.
+805,28,true_false,preview,806,Bring the same ID you booked with.,,true,,,True. Centres check it.
+806,28,multiple_choice,main,,Bring which ID on test day?,Student card|ID photocopy|Original passport,2,,,"Same ID as booking: your passport or approved ID, no copies or student cards. Arrive early. Check centre rules."
+807,28,multiple_choice,exercise,806,Which ID works at check-in?,Digital photo|Booked ID|Transit card,1,,,Present the exact same original passport or national ID used at booking — not a digital photo or transit card.
+808,28,select_blank,exercise,806,Bring the exact valid ID used at ___.,school|work|booking,2,,,Check-in verifies the exact passport or national ID entered during booking.
+809,28,multiple_choice,exercise,806,When should you arrive at the test centre?,Early|On time|Ten late,0,,,Arrive early for ID checks and biometric photo — arriving right on time or late risks refusal.
+810,28,select_blank,exercise,806,Arrive ___ so ID check-in is calm.,late|early|last,1,,,Allow plenty of time for security and check-in.
+811,28,multiple_choice,exercise,806,Where do you check phone bans?,Study forum|Friend advice|Centre rules,2,,,Always read official centre rules — study forums and friend advice vary by venue.
+812,28,select_blank,exercise,806,Check official centre ___ before test day.,rules|scores|papers,0,,,Centre rules tell you what is allowed inside the room (unlike scores or past papers).
+813,28,true_false,preview,814,IELTS suggests results last two years.,,true,,,True. As a recommended maximum.
+814,28,multiple_choice,main,,One Skill Retake lets you re-sit:,All four|Just one|Two skills,1,,,One Skill Retake lets you re-sit just one skill once within 60 days after a computer test (check acceptance). Two-year guide.
+815,28,select_blank,exercise,814,Results are a two-___ guide.,week|day|year,2,,,Two-year guide.
+816,28,multiple_choice,exercise,814,"After two years, what may institutions require?",New proof|Higher band|Extra course,0,,,"Results carry a two-year guide, so institutions may ask for new English proof — not automatically a higher band or extra course."
+817,28,multiple_choice,exercise,814,One Skill Retake covers how many skills?,Three|One|Two,1,,,It covers only one skill per full computer test — not two or three.
+818,28,select_blank,exercise,814,One Skill ___ lets you redo one skill.,Review|Remark|Retake,2,,,One Skill Retake lets you re-sit one skill (remarking is Enquiry on Results).
+819,28,select_blank,exercise,814,Take One Skill Retake within ___ days.,60|90|30,0,,,Book and sit One Skill Retake within 60 calendar days of your original full computer test date.
+820,28,multiple_choice,exercise,814,What is the One Skill Retake deadline?,30 days|60 days|90 days,1,,,You must take One Skill Retake within 60 days of your original computer test — not 30 or 90 days.
+821,28,true_false,preview,822,Good preparation lowers stress.,,true,,,True. Know the routine.
+822,28,multiple_choice,main,,Which tool tracks your own recurring slips?,Overview|Word limit|Error log,2,,,An error log tracks mistakes — not an overview (Task 1) or word limit (Listening/Reading).
+823,28,multiple_choice,exercise,822,The summary of Task 1 main trends is?,Overview|Position|Error log,0,,,Overview summarises Task 1 trends — not position (Task 2) or error log.
+824,28,multiple_choice,exercise,822,Your clear Task 2 stance is your?,Overview|Position|Word limit,1,,,Position is your essay answer — not overview or word limit.
+825,28,multiple_choice,exercise,822,What sets the maximum words per answer?,Error log|Overview|Word limit,2,,,Word limit caps answer length — not error log or overview.
+826,28,match_pairs,exercise,822,Match each exam-prep term to its meaning.,Word stress↔one stronger syllable|Intonation↔voice pitch rise and fall|Qualifier↔word limiting a claim|Context clue↔nearby hint to meaning|Process diagram↔steps shown in order,,,,Each term goes with its short meaning.
+827,1,multiple_choice,exam,,"Start 09:00, no breaks. Writing ends?",11:30|10:30|12:30,0,,,"Listening (~30 min), Reading (60 min) and Writing (60 min) total ~2.5 hours, so ~11:30 — not 10:30 or 12:30."
+828,1,true_false,exam,,Computer Writing also lasts 60 minutes total.,,true,,,True. Computer and Writing on Paper share the exact same 60-minute total for both Writing tasks.
+829,1,multiple_choice,exam,,Which goal requires IELTS Academic?,Degree entry|Secondary school|Work migration,0,,,Degree entry and professional registration need IELTS Academic; school and migration routes usually use General Training.
+830,2,multiple_choice,exam,,"L6.5, R7.5, W6, S7.0. Overall band?",6.5|6.8|7.0,2,,,"Average is 27.0 ÷ 4 = 6.75, which rounds up to Band 7.0 — not 6.5 or 6.8."
+831,2,true_false,exam,,A 6.125 average rounds up to 6.5.,,false,,,False. Only .25 and above round up to the next half band; 6.125 is closer to 6.0.
+832,2,multiple_choice,exam,,Two Task 2 criteria carry how much weight?,25%|50%|75%,1,,,"Each of the four criteria counts 25%, so two criteria equal 50% — not 25% or 75%."
+833,3,multiple_choice,exam,,Paraphrase for 'cut travel time'?,shorter trips|later flights|higher fares,0,,,"'Shorter trips' matches 'cut travel time'; 'later flights' delays departure, and 'higher fares' concerns price."
+834,3,multiple_choice,exam,,Nominalise 'Cities expanded fast':,grew fast|city expansion|fast expanding,1,,,'City expansion' turns the verb 'expanded' into the noun 'expansion'. The others keep verb or participle forms.
+835,4,multiple_choice,exam,,'Heavy rain ___ floods.' Cause → effect?,leads to|results from|depends on,0,,,'Leads to' points forward from cause (rain) to effect (floods). 'Results from' and 'depends on' point backward.
+836,4,multiple_choice,exam,,Natural essay collocation?,do awareness|raise awareness|make awareness,1,,,'Raise awareness' is natural academic English; 'do awareness' and 'make awareness' are unnatural collocations.
+837,4,multiple_choice,exam,,71% → 73% rise is called?,dramatic shift|rapid drop|marginal rise,2,,,A 2-point gain is a marginal rise — not a dramatic shift or rapid drop.
+838,5,multiple_choice,exam,,"Bridges, broadband, lanes = city ___?",infrastructure|biodiversity|literacy,0,,,Transport and utility networks form city infrastructure — not biodiversity (species variety) or literacy (reading skill).
+839,5,multiple_choice,exam,,Robots replacing warehouse packers = ___?,urbanisation|automation|privacy,1,,,Machines performing human tasks is automation — not urbanisation (city growth) or privacy (data protection).
+840,6,multiple_choice,exam,,'The lab ___ opened employs nurses.',who|where|that,2,,,"'That' (or 'which') refers to the subject 'lab' before verb 'opened'; 'who' is for people, and 'where' cannot act as subject here."
+841,6,multiple_choice,exam,,"Unreal condition: 'If she ___ free, we would meet.'",were|is|will,0,,,Unreal present conditionals use past 'were' + 'would' — not real 'is' or 'will'.
+842,7,multiple_choice,exam,,Correct subject-verb agreement?,list are|list is|items is,1,,,Singular subject 'list' takes 'is'. 'List are' and 'items is' break subject-verb agreement.
+843,7,true_false,exam,,"'Costs fell, sales rose.' is grammatically correct.",,false,,,False. Two complete clauses joined only by a comma create a comma splice.
+844,8,multiple_choice,exam,,Paper Listening ends. Time to copy answers?,2 min|10 min|Zero min,1,,,Paper Listening (where offered) gives 10 minutes to transfer answers; computer Listening gives 2 minutes to review.
+845,8,multiple_choice,exam,,Max two words: 'two-way street'?,Valid|Too long|Zero marks,0,,,"'Two-way' is hyphenated (1 word), so 'two-way street' is 2 words (valid) — not too long or zero marks."
+846,9,multiple_choice,exam,,Map phrase showing movement direction?,turn left|kiosk sign|garden gate,0,,,'Turn left' directly gives movement direction; 'kiosk sign' and 'garden gate' name landmarks or places.
+847,9,multiple_choice,exam,,Four projects matched to six rooms?,Completion|Matching|Short answer,1,,,Pairing items from two lists is a matching task — not form completion (filling gaps) or short answers.
+848,10,multiple_choice,exam,,"'Bus 4:15—no, wait, 4:45.' Write?",4:15|Both|4:45,2,,,"The speaker corrects 4:15 to 4:45. Only the final corrected answer (4:45) earns the mark, never both times."
+849,10,multiple_choice,exam,,'Turning now to remedies.' Next?,Fixes|Causes|Recap,0,,,'Turning now to remedies' opens fixes — not causes or a recap.
+850,11,multiple_choice,exam,,Find 1884 patent name fast:,Close read|Scan 1884|Skim titles,1,,,"Scan for 1884 and capitalised names. Close reading wastes time, and skimming titles only gives the broad topic."
+851,11,multiple_choice,exam,,24 min on Reading P1. Next?,Keep trying|Restart P1|Move on,2,,,"Guess, then move on to protect time for passages 2 and 3. Keeping on P1 or restarting jeopardises 26 later marks."
+852,12,multiple_choice,exam,,Text mentions bikes only. Claim: cheaper tickets.,Not Given|False|True,0,,,"Ticket prices are never mentioned in the text, so Not Given — neither False nor True."
+853,12,true_false,exam,,'Trees cool streets.' Winter claim = Not Given.,,true,,,"True. The text says nothing about winter, so it is Not Given (not False)."
+854,13,multiple_choice,exam,,Canals cut cost; rail replaced them. Heading?,Canal digs|Transport shift|Barge care,1,,,'Transport shift' covers both canals and rail. 'Canal digs' and 'Barge care' focus on narrow or absent details.
+855,13,true_false,exam,,The heading list follows exact paragraph order.,,false,,,"False. Headings are listed in random order, even though paragraphs stay in sequence."
+856,14,multiple_choice,exam,,'Drought left reservoir depleted.' Meaning?,full|polluted|empty,2,,,'Drought' clues that 'depleted' means drained or nearly empty — not full or polluted.
+857,14,true_false,exam,,True-but-irrelevant MC options score zero.,,true,,,True. True-but-irrelevant statements are classic Reading multiple-choice traps.
+858,15,multiple_choice,exam,,"Wrote T1=138, T2=265. Too short?",Task 1|Task 2|Both,0,,,Task 1 requires at least 150 words (138 is short). Task 2 meets its 250-word minimum (265).
+859,15,multiple_choice,exam,,Energy chart overview (2000–2020)?,Solar 14%.|Wind rose.|Built 1962.,1,,,"'Wind rose.' gives a trend with no small figure; 'Solar 14%.' is detail, and 'Built 1962.' is outside the chart."
+860,16,multiple_choice,exam,,120→121→119→120→121 trend?,surged|dropped|stable,2,,,Hovering between 119 and 121 stayed essentially flat ('stable') — not 'surged' or 'dropped'.
+861,16,multiple_choice,exam,,Loans: 300 to 420. Rose ___ 120.,by|to|at,0,,,"420 − 300 = 120, so 'rose by 120'. 'To' and 'at' mark an end/point value."
+862,17,multiple_choice,exam,,Cycling 34% + walking 16% = ___?,Quarter|Half|Third,1,,,"34% + 16% = 50%, which is exactly half — not a quarter (25%) or a third (33%)."
+863,17,multiple_choice,exam,,Uncountable 'waste' takes?,number of|many of|amount of,2,,,Use 'amount of' with uncountable nouns like waste; 'number of' and 'many' suit countable plurals.
+864,18,multiple_choice,exam,,Step 3: 'Bricks ___ in a kiln.',are baked|we bake|you bake,0,,,Manufacturing processes use impersonal passive ('are baked'). 'We bake' and 'you bake' add personal pronouns.
+865,18,multiple_choice,exam,,1995→2025 cafe doubled width:,demolished|expanded|relocated,1,,,"Doubling in width means 'expanded'. 'Demolished' means torn down, and 'relocated' means moved elsewhere."
+866,19,multiple_choice,exam,,"T1=6.0, T2=7.5 (T2 ×2). Writing band?",6.5|6.75|7.0,2,,,(6.0 + 7.5 + 7.5) ÷ 3 = 7.0 — not unweighted 6.75 or lower 6.5.
+867,19,multiple_choice,exam,,Avoiding repeated 'Furthermore' scores under?,Cohesion|Lexis|Grammar,0,,,Coherence and cohesion grades natural linking and progression — not Lexical resource (word choice) or Grammatical accuracy (tenses).
+868,19,true_false,exam,,Copied prompt words count toward 250.,,false,,,False. Examiners discount copied prompt wording from both word count and vocabulary scoring.
+869,20,multiple_choice,exam,,"'Discuss both, give view': missing what?",Stats|Opinion|Title,1,,,Omitting your own opinion misses part of the prompt (hurting Task response). Essays need no stats or title.
+870,20,multiple_choice,exam,,An 'outweigh' essay requires a?,Pros list|Causes list|Verdict,2,,,'Outweigh' demands a clear verdict judging both sides — not just a pros list or causes list.
+871,21,multiple_choice,exam,,Intro supports zoos; ending opposes. Flaw?,Position shift|Layout slip|Copied text,0,,,Reversing stance mid-essay creates an inconsistent position — not wrong paragraphing or copied wording.
+872,21,multiple_choice,exam,,Thesis?,Transit exists.|Buses cut jams.|Topic debated.,1,,,'Buses cut jams.' gives a clear thesis view. 'Transit exists.' states a fact; 'Topic debated.' avoids a stance.
+873,22,multiple_choice,exam,,Best hedged Task 2 claim?,Always harms.|Never works.|May harm.,2,,,'May harm.' softens the claim accurately. 'Always harms.' and 'Never works.' overgeneralise beyond evidence.
+874,22,true_false,exam,,Strong conclusions add one new statistic.,,false,,,False. Never introduce new arguments or fresh evidence in the conclusion.
+875,23,multiple_choice,exam,,"'Fares rose. ___, ridership dropped.'",Consequently|Nevertheless|Additionally,0,,,"'Consequently' signals result. 'Nevertheless' shows contrast, and 'Additionally' adds extra support."
+876,23,multiple_choice,exam,,'Plastic bans spread. ___ cut litter.',This idea|Such bans|That ban,1,,,'Such bans' refers back accurately to 'Plastic bans'. 'This idea' is vague; 'That ban' mismatches the plural.
+877,24,multiple_choice,exam,,Best reply to 'Enjoy cooking?',"No.|Food.|Rarely, busy.",2,,,"'Rarely, busy.' answers and adds a brief reason. 'No.' is too bare, and 'Food.' misses the question."
+878,24,true_false,exam,,Bare 'Yes' replies reach Speaking Band 7.,,false,,,False. Bare yes/no answers limit Fluency and Vocabulary; always add a brief reason.
+879,25,multiple_choice,exam,,Done Part 2 at 1:05. Next?,Add story|Wait silently|Restart,0,,,"Share feelings & a short story to keep flowing toward 2 minutes. Waiting leaves silence, and restarting repeats yourself."
+880,25,multiple_choice,exam,,'Tool measuring fever' for thermometer?,Paraphrase|Circumlocution|Stress,1,,,Talking around a missing word in speech is circumlocution — not formal paraphrase or sentence stress.
+881,26,multiple_choice,exam,,Speculating on libraries in 2050?,Moved 2010.|Always DVDs.|Likely shift.,2,,,'Likely shift.' speculates about 2050; 'Moved 2010.' is past and 'Always DVDs.' is fixed present.
+882,26,multiple_choice,exam,,Missed Part 3 question from cough?,Ask repeat|Guess topic|Stay silent,0,,,"Politely ask to repeat it (Part 3 also allows rephrasing). Guessing risks going off topic, and staying silent hurts fluency."
+883,27,multiple_choice,exam,,"In 'reCORD my talk', word class?",Noun|Verb|Adverb,1,,,"reCORD (second syllable stressed) is a verb — REcord (first syllable) is a noun, never an adverb."
+884,27,true_false,exam,,Non-British accents can earn Band 8.,,true,,,"True. Any accent scores well if individual sounds, stress, rhythm and intonation are easy to understand."
+885,28,multiple_choice,exam,,Computer test 1 March. Retake by?,15 March|15 April|30 April,2,,,One Skill Retake must be taken within 60 calendar days of the original computer test — roughly 30 April.
+886,28,true_false,exam,,Expired passports are accepted at check-in.,,false,,,"False. Your ID must be original, valid and the one you booked with."
+887,1,true_false,preview,888,"L, R and W have no breaks.",,true,,,True. Only Speaking may be scheduled separately.
+888,1,order,main,,"Order first three papers, first to last.",Listening|Reading|Writing,,,,"Order: Listening, Reading, Writing (no breaks). Speaking timing: same day or within a week. Most take a computer test."
+889,1,select_blank,exercise,888,"In the test order, ___ comes immediately after Listening.",Reading|Writing|Speaking,0,,,The fixed order is Listening → Reading → Writing.
+890,1,select_blank,exercise,888,"No ___ between L, R and W.",breaks|timers|papers,0,,,"Listening, Reading and Writing run back-to-back in one sitting (~2 h 30 min)."
+891,1,select_blank,exercise,888,Speaking sits within ___ days of main test.,30|7|21,1,,,"Depending on your centre, Speaking is on the same day or within roughly 7 days."
+892,1,select_blank,exercise,888,Most centres deliver these test papers by ___.,phone|post|computer,2,,,"Most centres now deliver the test on computer; formats differ by place, so check yours."
+952,1,multiple_choice,exercise,888,Which paper starts the main sitting?,Listening|Speaking|Writing,0,,,"Listening comes first; Writing is last of the three, and Speaking is scheduled separately."
+953,1,multiple_choice,exercise,888,Which paper ends the main sitting?,Reading|Writing|Listening,1,,,"Writing follows Listening and Reading, so it closes the sitting."
+954,1,select_blank,exercise,888,The Speaking test is timed ___.,backwards|separately|secretly,1,,,"Speaking is booked separately, the same day or within about a week."
+955,1,select_blank,exercise,888,"Listening, Reading and Writing share one ___.",week|room rule|sitting,2,,,"All three papers run back to back in one sitting, without breaks."
+893,2,true_false,preview,894,An overall average ending in .25 rounds up to .5.,,true,,,True. Averages of .25 round up to .5 and .75 round up to the next whole band.
+894,2,match_pairs,main,,Match each four-skill average to its official overall band.,6.125↔6.0|6.25↔6.5|6.75↔7.0|7.25↔7.5,,,,"An average ending .25 or .75 rounds up. Raw scores out of 40: about 15 is Band 5, 23 Band 6, 30 Band 7."
+895,2,select_blank,exercise,894,An average of 7.75 rounds up to Band ___.,7.5|8.0|7.8,1,,,Midpoints ending in .75 always round up to the next whole band (8.0).
+896,2,select_blank,exercise,894,About ___/40 equals Band 7 (L/R).,23|30|35,1,,,"Typical benchmarks: Band 6 ≈ 23, Band 7 ≈ 30, Band 8 ≈ 35 (minor test-to-test variation applies)."
+897,2,select_blank,exercise,894,About 23/40 equals Band ___.,6|7|5,0,,,Roughly 23/40 maps to Band 6 on both Listening and Academic Reading.
+898,2,select_blank,exercise,894,Band 5 Reading needs about ___/40.,20|15|10,1,,,Raw-score cutoffs vary slightly between Listening (16) and Academic Reading (15) at Band 5.
+899,8,true_false,preview,900,Computer Listening gives 2 checking minutes.,,true,,,True. Paper Listening (where offered) gives 10 minutes to transfer answers.
+900,8,match_pairs,main,,Match format to end transfer time.,Computer Listening↔2 min to check answers|Paper Listening (if offered)↔10 min to transfer answers|Academic Reading↔0 min extra transfer time,,,,"Transfer time: 2 min check (computer), 10 min transfer (paper), 0 (Reading). AND/OR A NUMBER & Choose TWO apply."
+901,8,select_blank,exercise,900,Paper Listening gives ___ transfer minutes.,2|10|5,1,,,Paper Listening includes 10 extra minutes for transferring answers to the sheet.
+902,8,multiple_choice,exercise,900,2 words + number: '24 blue doors'?,Valid|Over limit|Wrong format,0,,,'24 blue doors' = 1 number + 2 words (valid) — not over limit or wrong format.
+903,8,select_blank,exercise,900,'Choose TWO letters': pick a ___.,single|pair|trio,1,,,Pick-TWO multiple choice requires a pair of letters (one mark per correct letter).
+904,8,select_blank,exercise,900,Missed one Listening item? Move to ___.,first|last|next,2,,,The audio will not pause; let a missed item go so you do not miss the next answers.
+905,9,true_false,preview,906,Flow-chart completion shows linked steps with missing words.,,true,,,True. Boxes and arrows show a process or sequence in both Listening and Reading.
+906,9,match_pairs,main,,Match extra Listening task to action.,Flow-chart completion↔fill gaps in linked process boxes|Short-answer question↔write brief facts from the audio|Diagram labelling↔name parts on a visual plan,,,,"Listening also uses flow-charts, short answers and diagram labels. ALL CAPS answers are allowed."
+907,9,select_blank,exercise,906,A flow-chart task connects steps in order using ___.,arrows|footnotes|margins,0,,,Follow the arrows to track which stage the speaker explains next.
+908,9,select_blank,exercise,906,Listening short answers obey the ___.,page count|word limit|accent rule,1,,,Every completion and short-answer task enforces the stated word limit.
+909,9,select_blank,exercise,906,Diagram labelling names parts of a ___.,report|story|machine,2,,,"Diagrams typically show equipment, machines or building layouts — not a report or story."
+910,9,select_blank,exercise,906,ALL CAPS in L/R answers is ___.,allowed|banned|penalised,0,,,ALL CAPS is permitted and avoids ambiguous lowercase/capitalisation errors (check spelling carefully).
+911,12,true_false,preview,912,True/False/Not Given checks facts while Yes/No/Not Given checks writer views.,,true,,,True. Always match the exact label set requested in the instructions.
+912,12,match_pairs,main,,Match each Reading label task to its focus.,True/False/Not Given↔factual statements in the text|Yes/No/Not Given↔writer opinions and claims,,,,Do not mix the labels: write True/False for fact tasks and Yes/No for writer-view tasks.
+913,12,select_blank,exercise,912,Writing 'TRUE' on writer views can ___ a mark.,double|lose|keep,1,,,"Use the exact label requested (YES/NO for writer views, TRUE/FALSE for facts) to avoid losing easy marks."
+914,12,reading_passage,exercise,912,"Instruction: Write YES, NO or NOT GIVEN. Text: 'In my view, cycling lanes make cities safer for commuters.'",The writer favours cycling lanes.|TRUE|YES|NOT GIVEN,1,,,"Because the prompt specifies YES/NO/NOT GIVEN, write YES (not TRUE)."
+915,12,select_blank,exercise,912,Fact-checking passages use ___ labels.,YES/NO|AGREE/DISAGREE|TRUE/FALSE,2,,,Factual statements use TRUE/FALSE/NOT GIVEN labels.
+916,17,true_false,preview,917,Static charts show one point in time.,,true,,,True. Static charts compare groups; dynamic charts add trend language.
+917,17,match_pairs,main,,Match Task 1 term to meaning.,"Static chart (one year)↔compare groups without trend verbs|Dynamic chart (multi-year)↔describe rises, falls and comparisons|Percentage point↔difference between two % figures|Task achievement↔Task 1 criterion for key features",,,,"Task achievement scores Task 1 (150 words, clear overview, key features). Use percentage points when subtracting two percentages."
+918,17,select_blank,exercise,917,A 2022-only chart is ___ (no trends).,dynamic|static|process,1,,,"One year shows no change over time, so use comparison language rather than trend verbs."
+919,17,select_blank,exercise,917,10% to 25% is 15 ___.,percentage points|total years|raw ratios,0,,,25% − 10% = 15 percentage points (a 150% relative increase).
+920,17,select_blank,exercise,917,Grouping 20 table cells scores under ___.,Task achievement|Task response|Pronunciation,0,,,Task achievement rewards clear selection of key features in tables and charts (not the Task 2 essay criterion).
+921,17,select_blank,exercise,917,A 2005–2025 table is ___ (needs trends).,static|dynamic|process,1,,,"Multiple years make it dynamic, so pair trend language with comparisons."
+922,18,true_false,preview,923,Map tenses follow each map's date.,,true,,,True. Past-to-past uses past simple; past-to-now uses present perfect; future plans use passive future forms.
+923,18,match_pairs,main,,Match map/cycle to verb form.,1990 vs 2010 map↔past simple passive (was built)|1990 vs today map↔present perfect (has been built)|Today vs planned map↔future passive (will be built)|Natural cycle (e.g. rain)↔often active voice (evaporates),,,,"Match map tenses to the dates shown. Natural cycles often use active verbs, plus an overview stating total stages and start/end points."
+924,18,select_blank,exercise,923,"'Since 1980, parks ___ replaced.'",were|have been|will be,1,,,"'Since' links past to now, so use the present perfect passive: 'have been replaced'."
+925,18,select_blank,exercise,923,Future map: 'A bridge will ___ built.',been|be|being,1,,,Proposed developments require future/planned passive forms.
+926,18,select_blank,exercise,923,Natural cycles often use ___ voice.,active|passive|imperative,0,,,"Natural events often happen without a human agent, so active voice is common (passive also appears sometimes)."
+927,18,select_blank,exercise,923,Process overviews name start and ___ steps.,cost|final|minor,1,,,Naming the count plus starting and final steps gives a complete process overview.
+928,20,true_false,preview,929,'Positive or negative?' is an opinion essay.,,true,,,"True. State a clear view on whether it is mostly positive, negative or mixed."
+929,20,match_pairs,main,,Match Task 2 cue to essay type.,Positive or negative development?↔opinion essay|Discuss both views and give yours↔discussion essay|What are the advantages and disadvantages?↔cover both (no verdict needed)|Why is this happening and how to solve it?↔problem and solution essay,,,,Match cues cleanly; balanced pros/cons need no verdict. Using I is fine; no contractions in Task 2.
+930,20,select_blank,exercise,929,'Positive or negative?' needs a clear ___.,table|view|date,1,,,"Take a clear view (positive, negative, or balanced with explanation) throughout."
+931,20,select_blank,exercise,929,No 'outweigh' word? Cover ___ sides equally.,neither|both|several,1,,,Cover both sides equally unless the prompt explicitly asks which side outweighs the other.
+932,20,select_blank,exercise,929,"In Task 2 opinion essays, 'I' is ___.",allowed|banned|wrong,0,,,'I agree' or 'In my view' is completely acceptable in opinion/discussion essays.
+933,20,select_blank,exercise,929,Avoid informal contractions like '___'.,therefore|don't|however,1,,,"Write full academic forms ('do not', 'cannot') instead of contractions."
+934,24,true_false,preview,935,Speaking lasts 11–14 minutes total.,,true,,,True. Part 1: 4-5 min; Part 2: 3-4 min; Part 3: 4-5 min.
+935,24,match_pairs,main,,Match each Speaking part to its official duration.,Part 1 (Interview)↔4-5 min (familiar)|Part 2 (Long turn)↔3-4 min (topic card)|Part 3 (Discussion)↔4-5 min (abstract),,,,"Part 1: 4-5 min. Part 2: 3-4 (prepare 1, talk 1-2). Part 3: 4-5. Criteria include Pronunciation."
+936,24,select_blank,exercise,935,Speaking Part 1 usually lasts ___ minutes.,1-2 min|4-5 min|8-10 min,1,,,Part 1 covers ID check and familiar questions for 4-5 minutes.
+937,24,select_blank,exercise,935,Part 2 talk lasts ___ after prep.,1-2 min|3-4 min|4-5 min,0,,,Speak for between 1 and 2 minutes (stop only when the examiner says so).
+938,24,select_blank,exercise,935,Speaking Part 3 abstract discussion lasts ___ minutes.,2-3 min|1-2 min|4-5 min,2,,,Part 3 runs 4-5 minutes of two-way discussion linked to Part 2's theme.
+939,24,select_blank,exercise,935,"Speaking criteria: F&C, LR, GRA, and ___.",Spelling|Pronunciation|Handwriting,1,,,The fourth official Speaking criterion is Pronunciation (not Spelling or Handwriting).
+940,27,true_false,preview,941,English rhythm stresses key content words.,,true,,,"True. Content words carry meaning; function words (to, of, a) shorten."
+941,27,match_pairs,main,,Match each natural-speech feature to what it does.,Sentence stress↔highlights key meaning words|Rhythm↔alternates strong and weak beats|Connected speech↔links neighbouring words smoothly|Chunking↔pauses between thought groups,,,,"Sentence stress, rhythm, connected speech and chunking all raise Pronunciation clarity."
+942,27,select_blank,exercise,941,Stress key ___ words in a sentence.,grammar|content|silent,1,,,"Content words (verbs, nouns, adjectives) carry meaning and receive sentence stress."
+943,27,select_blank,exercise,941,'Turn it off' blended = ___ speech.,connected|written|silent,0,,,Connected speech smoothly blends ending consonants into following vowels.
+944,27,select_blank,exercise,941,Pausing between phrases is called ___.,rushing|chunking|stress,1,,,Chunking into thought groups makes long answers effortless to follow.
+945,27,select_blank,exercise,941,Alternating strong and weak beats produces natural English ___.,rhythm|pitch|intonation,0,,,Natural rhythm keeps speech flowing evenly rather than syllable-by-syllable.
+946,28,true_false,preview,947,Enquiry on Results requests a re-mark.,,true,,,True. Apply within 6 weeks; the fee is refunded if your band score rises.
+947,28,match_pairs,main,,Match post-test rule to key condition.,Enquiry on Results↔apply within 6 weeks; fee refunded if raised|One Skill Retake limit↔once per full computer test within 60 days|Original TRF kept↔choose old or new TRF; verify acceptance|Writing on Paper retake↔retaken handwritten in same mode,,,,Enquiry on Results re-marks a score (6 weeks). One Skill Retake re-sits one skill once per test within 60 days (same mode; check receiver acceptance).
+948,28,select_blank,exercise,947,Apply for Enquiry on Results within ___ weeks.,2|6|12,1,,,The official deadline for Enquiry on Results is 6 weeks from the test date.
+949,28,select_blank,exercise,947,"If re-mark raises score, fee is ___.",doubled|refunded|kept,1,,,Your Enquiry on Results fee is refunded whenever any requested score increases.
+950,28,select_blank,exercise,947,Writing on Paper retake is taken ___.,typed|handwritten|dictated,1,,,One Skill Retake must use the exact same delivery mode as your original test.
+951,28,select_blank,exercise,947,Universities may reject ___.,Skill Retake|Academic IELTS|computer IELTS,0,,,Confirm acceptance of One Skill Retake before booking; some visa bodies require one single sitting.

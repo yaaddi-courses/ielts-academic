@@ -1,0 +1,55 @@
+{
+  "id": "9a4e7c21f6b3",
+  "title": "IELTS Academic Preparation",
+  "description": "Get ready for the IELTS Academic test: format and band scores, Listening and Reading question types, Writing Task 1 and Task 2, Speaking, and the academic words and grammar behind them. Independent study help, not affiliated with or endorsed by the IELTS partners. Pair it with full timed practice tests.",
+  "image": "cover.png",
+  "file": "ielts-academic.yaaddi",
+  "version": "1.0.0",
+  "tags": [
+    "ielts",
+    "english",
+    "exam",
+    "academic",
+    "study-abroad",
+    "intermediate"
+  ],
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "notes": "Initial release - 28 decks, 113 packs, 955 cards."
+    }
+  ],
+  "yaaddiFile": "ielts-academic.yaaddi",
+  "minAppVersion": "1.2.0",
+  "toc": [
+    "The Four Skills",
+    "Band Scores",
+    "Paraphrasing",
+    "Academic Words",
+    "Topic Words",
+    "Sentence Building",
+    "Common Errors",
+    "Listening Basics",
+    "Listening Question Types",
+    "Listening Traps",
+    "Reading Strategy",
+    "True, False, Not Given",
+    "Matching Tasks",
+    "Completion and Choice",
+    "Task 1 Basics",
+    "Describing Trends",
+    "Comparing Data",
+    "Processes and Maps",
+    "Task 2 Basics",
+    "Question Types",
+    "Planning and Position",
+    "Building Paragraphs",
+    "Coherence and Cohesion",
+    "Speaking Basics and Part 1",
+    "Part 2 Long Turn",
+    "Part 3 Discussion",
+    "Sounding Clear",
+    "Final Preparation"
+  ]
+}

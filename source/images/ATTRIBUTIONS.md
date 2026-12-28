@@ -1,0 +1,3 @@
+- unit1.png to unit12.png, unit14.png to unit19.png, unit21.png to unit25.png, unit27.png, unit28.png, course-cover.png (and ../../cover.png): generated with Google Gemini (web), 2026-12-27.
+- unit13.png, unit20.png, unit26.png: regenerated to fix visual accuracy (interlocking puzzle tabs, essay pages instead of envelopes, 2-person Speaking Part 3 interview), 2026-12-27.
+- diagram-bars.png, diagram-line.png, diagram-pie.png, diagram-process.png, diagram-map.png: code-drawn Task 1 diagrams (exact invented example data; line/process/map polished with PIL), 2026-12-27.
